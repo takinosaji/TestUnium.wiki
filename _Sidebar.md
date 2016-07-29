@@ -8,6 +8,10 @@
     - [[1.0.0|1.0.0]]
 * **Operation manual**
   - [[Get started|Get started]]
-  - **[[Test class customization|Test class customization]]**
+  - **[[Customization|Customization]]**
+    - [[Web driver|Web driver]]
+    - [[Settings|Settings]]
+    - [[Steps|Steps]]
+    - [[Sessions|Sessions]]
 * **Advanced usage**
   - [[Extending framework|Extending framework]]
