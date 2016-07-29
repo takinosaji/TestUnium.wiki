@@ -13,5 +13,8 @@
     - [[Settings|Settings]]
     - [[Steps|Steps]]
     - [[Sessions|Sessions]]
+  - [[PageObjects|PageObjects]]
+  - [[Steps|Steps]]
+  - [[Sessions|Sessions]]
 * **Advanced usage**
   - [[Extending framework|Extending framework]]
