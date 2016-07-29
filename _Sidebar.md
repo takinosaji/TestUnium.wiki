@@ -1,7 +1,7 @@
 **Index**
 
 * **Overview**
-  - [[Introduction|Introduction]]
+  - [[Introduction|Home]]
   - [[Environment requirements|Environment requirements]]
   - [[Distribution and installation|Distribution and installation]]
   - **Release notes**
