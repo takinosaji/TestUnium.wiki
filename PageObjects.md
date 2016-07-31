@@ -55,6 +55,7 @@ At least it is up to you how to provide an access to web elements, but you shoul
 **Markers** is a special mechanism that allows us to check that desired web page is actually displayed in the browser. As a part of *PageObject* class it is defined as a collection as an *IWebElement*s. You may specify as many *IWebElement*s as markers as you wish, but at least one.
 
 There are several ways to define Markers for PageObject. 
+
 The first way - by using [MarkerAttribute] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute). For specifying multiple markers use multiple attributes.
 By this way we define markers for any instance of **PageObject** class if others are not passed as a parameter in _IWebDriver.**GetPage**_ method.
 
