@@ -70,3 +70,10 @@ public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction,
 #### Lazy loading
 
   * [[Lazy] Attribute] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute) - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
+
+### Instantiation of PageObjects
+
+In order to create an instance of PageObject write:
+```cs
+var gitHubPage = Driver.GetPage<GitHubMainPage>();
+```
