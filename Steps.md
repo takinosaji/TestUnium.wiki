@@ -2,6 +2,11 @@
 
 ### What is Step
 
+**Step** - is one of the core concepts of the framework.
+It is an abstraction, which is represented by a class, which plays role for the set of actions, wich can be separeted as logically completed one action or step (Login, Logout, SendEmail, CreateUser etc.).
+
 ### Anatomy of Step
+
+In order to create Step you need to define a new class, which must be derived from [**WebDriverStep**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Instantiation/Stepping/Steps/WebDriverStep.cs) class. In this class you should create a *public* field
 
 ### Instantiation of Steps
