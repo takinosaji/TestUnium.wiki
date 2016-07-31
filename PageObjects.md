@@ -10,11 +10,11 @@
 ### What is PageObject
 
 PageObject - is one of the core concepts of the framework.
-It is an abstraction, which is represented by a class, which plays role as a container of the HTML - elements of certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
+It is an abstraction, which is represented by a class, which plays role for the container of the HTML elements for certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
 
 ### Creating your PageObjects
 
-To create PageObject you need to create your class (I advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which extends PageObject class of the framework. 
+In order to create PageObject you need to define your class (we advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which must be derived from **PageObject** class of the framework. 
 
 Have a look at the Example to see what is PageObject:
 
@@ -38,7 +38,7 @@ Have a look at the Example to see what is PageObject:
    }
 ```
 
-At the example we create our GitHubMainPage class to describe MainPage (https://github.com/). To describe HTML-elements  you can use:
+At the example we create our **GitHubMainPage class** to describe MainPage (https://github.com/). To describe HTML-elements  you can use:
 
    * properties - in this way you create a property with IWebElement type and "FindsBy" attribute (with property 'How' -  to define selector name and  'Using' - to put selector String itself)
 
