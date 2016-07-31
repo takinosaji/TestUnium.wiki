@@ -13,7 +13,7 @@ PageObject - is one of the core concepts of the framework.
 It is an abstraction, which is represented by a class, which plays role as a container of the HTML - elements of certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
 Have a look at the Example to see what is PageObject:
 
-'''c#
+```c#
    namespace PageObjects
    {
        [Lazy]
@@ -30,7 +30,7 @@ Have a look at the Example to see what is PageObject:
            }
        }
    }
-'''
+```
 
 ### Creating your PageObjects
 
