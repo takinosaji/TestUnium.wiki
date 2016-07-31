@@ -14,7 +14,7 @@ It is an abstraction, which is represented by a class, which plays role for the 
 
 ### Creating your PageObjects
 
-In order to create PageObject you need to define your class (we advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which must be derived from **PageObject class** of the framework. 
+In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes:) ), which must be derived from **PageObject class** of the framework. 
 
 *Have a look at the Example to see what is PageObject:*
 
@@ -35,15 +35,25 @@ In order to create PageObject you need to define your class (we advise you to na
        }
 ```
 
-At the example we create our **GitHubMainPage class** to describe MainPage (https://github.com/). To describe HTML-elements  you can use:
+As you see on the example we create our **GitHubMainPage class** to describe MainPage (https://github.com/). 
 
-   * properties - in this way you create a property with IWebElement type and "FindsBy" attribute (with property 'How' -  to define selector name and  'Using' - to put selector String itself)
+In order to access HTML-elements of a web page within your code you can use several approaches.
+First and the most convenient one is about using *properties*, decorated with **FindsBy** attribute. In this case that properties will be initialized just after checking of page **Markers** during the creation of the page. 
+
+The page is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Extensions/SeleniumExtensions.cs): 
+'''cs
+
+'''
+
+
+
+(with property 'How' -  to define selector name and  'Using' - to put selector String itself)
 
    * standard methods (if you want to use SeleniumDriver ExpectedConditions methods).
 
 #### Used PageObject Attributes
 
-  * [[Marker] Attribut] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute). 
+  * [[Marker] Attribute] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute). 
     Marker - is an unique web-page element, that we are looking on the page when create an instance of our PageObject       class, to check that needed page is uploaded. We can put several Markers in the one PageObject class. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, verifying page is uploaded.
-  * [[Name] Attribut] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) - sets an unique name of our PageObject, that will be used by the framework. If we don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
-  * [[Lazy] Attribut] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute) - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
+  * [[Name] Attribute] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) - sets an unique name of our PageObject, that will be used by the framework. If we don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
+  * [[Lazy] Attribute] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute) - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
