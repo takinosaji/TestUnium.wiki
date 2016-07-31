@@ -62,7 +62,7 @@ public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction,
 
 #### Markers
   * [Marker] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute) Attribute. 
-    *Marker* - a special mechanizm that allows us to check that needed page is uploaded. It is defined as an unique web-page element, that we are looking on the page when create an instance of our PageObject class. We can decorate  one PageObject class with several Markers attributes. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, to verify that exactly needed page is uploaded.
+    *Marker* - a special mechanizm that allows us to check that needed page is actually displayed in the browser. It is defined as an unique web-page element, that we are looking on the page when create an instance of our PageObject class. We can decorate one PageObject class with several Markers attributes. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, to verify that exactly needed page is uploaded.
 
 #### Names
   * [Name] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) Attribute- sets an unique name of our PageObject, that will be used by the framework. If you don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
