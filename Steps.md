@@ -15,7 +15,7 @@ public abstract class BaseStep : WebDriverStep
         public CustomSettings MySettings => (CustomSettings)Settings;
     }
 ```
-Than you create Steps classes derived from base Step class, where you provide appropriate logic.
+Than you create Steps classes derived from base Step class, where you override metod *Execute* and provide appropriate logic in it.
 See example:
 ```cs
 public abstract class Login : BaseStep 
