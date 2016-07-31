@@ -2,8 +2,8 @@
 
 **[LazyAttribute](https://github.com/takinosaji/TestUnium/blob/master/src/TestUnium/Paging/LazyAttribute.cs)** - is designed for decorating **PageObjects**. 
 
-Specifying this attribute you instruct the framework to suppress checking for presence of elements defined as Markers for particular page at the moment of it creation: 
-```cs
- var somePage = Driver.GetPage<SomePageType>();
-```
+Specifying this attribute you instruct the framework to suppress checking for presence of elements defined as Markers for particular page at the moment of it creation: ```cs var somePage = Driver.GetPage<SomePageType>();```
+
+In case of using lazy loading of a page don`t forget to call ```c#
+
 The goal of creating such an opportunity for user is predefined by necessity create instances of your page object classes before related web page will be presented in your browser tab.
