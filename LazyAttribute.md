@@ -9,6 +9,6 @@ In case of using lazy loading of a page don`t forget to call next method before 
 somePage.Load();
 ```
 
-Please, keep in mind, that you can suppress immediate initialization of property based web elements in your class avoiding specifying this attribute. It may be useful in situation when you want to postpone this initialization only in particular cases without making your **PageObject** completely lazy :)
+Please, keep in mind, that you can suppress immediate initialization of property based web elements in your class avoiding specifying this attribute. It may be useful in situation when you want to postpone this initialization only in particular cases without making your **PageObject** completely lazy :) In order to accomplish this just use one of the next _IWebDriver.**GetPage**_ reloads passing **suppressLoad** to **true**.
 
 The goal of creating such an opportunity for user is predefined by necessity create instances of your page object classes before related web page will be presented in your browser tab.
