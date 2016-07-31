@@ -29,7 +29,7 @@ Have a look at the Example to see what is PageObject:
            [FindsBy(How = How.XPath, Using = "//*[text() = 'Sign up for GitHub']")]
            public IWebElement SignUpBtn { get; set; }
 
-           public IWebElement StikySignUpBtn()
+           public IWebElement StickySignUpBtn()
            {
                return Driver.FindStickyElement(By.XPath("//*[text() = 'Sign up for GitHub']"));
            }
