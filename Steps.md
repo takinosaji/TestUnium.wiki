@@ -7,6 +7,13 @@ It is an abstraction, which is represented by a class, which plays role for the 
 
 ### Anatomy of Step
 
-In order to create Step you need to define a new class, which must be derived from [**WebDriverStep**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Instantiation/Stepping/Steps/WebDriverStep.cs) class. In this class you should create a *public* field
+In order to create Step you need to define a new class, which must be derived from [**WebDriverStep**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Instantiation/Stepping/Steps/WebDriverStep.cs) class. In this class you should create a *public* field to initialize custom *Settings*, that will be used in the Step.
+See example:
+```cs
+public abstract class BaseStep : WebDriverStep
+    {
+        public CustomSettings MySettings => (CustomSettings)Settings;
+    }
+```
 
 ### Instantiation of Steps
