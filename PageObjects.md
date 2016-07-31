@@ -65,11 +65,11 @@ public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction,
 
 #### Names
 
-  * [Name] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute)Attribute- sets an unique name of our PageObject, that will be used by the framework. If we don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
+  * [Name] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) Attribute- sets an unique name of our PageObject, that will be used by the framework. If we don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
 
 #### Lazy loading
 
-  * [Lazy] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute)Attribute - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
+  * [Lazy] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute) Attribute - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
 
 ### Instantiation of PageObjects
 
