@@ -43,9 +43,9 @@ public class GitHubMainPage : PageObject
 As you see on the example we have created simple PageObject class to describe [GitHub main page](https://github.com). 
 
 In order to access HTML-elements of a web page within your code you can use several approaches.
-First and the most convenient one is about using *properties*, decorated with **FindsBy** attribute (SignUpBtn property in our example). In this case these properties will be initialized just after checking of page **Markers** during the creation of the page. 
-The second approache is to define methods which returns IWebElements. Inside this method you can instantiate IWebElement manualy, perform any cheks and than return that element (StickySignUpBtn method in our example).
-At least it is up to you how to provide an access to web elements, but you should keep in mide this features and the way the page is created.
+ First and the most convenient one is about using *properties*, decorated with **FindsBy** attribute (SignUpBtn property in our example). In this case these properties will be initialized just after checking of page **Markers** during the creation of the page. 
+ The second approache is to define methods which returns IWebElements. Inside this method you can instantiate IWebElement manualy, perform any cheks and than return that element (StickySignUpBtn method in our example).
+ At least it is up to you how to provide an access to web elements, but you should keep in mide this features and the way the page is created.
 
 The page itself is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Extensions/SeleniumExtensions.cs): 
 ```cs
