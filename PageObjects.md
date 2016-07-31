@@ -77,3 +77,8 @@ In order to create an instance of PageObject write:
 ```cs
 var gitHubPage = Driver.GetPage<GitHubMainPage>();
 ```
+
+To pass dirrerent data, that can be used in the certain pageObject instance you can use *lambda expressions*: 
+```cs
+var gitHubPage = Driver.GetPage<GitHubMainPage>(s => { s.LoginName = "LoginName"; });
+```
