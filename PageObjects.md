@@ -58,11 +58,6 @@ public TPageObject GetPage<TPageObject>(Boolean supressMarkerCheck, params By[] 
 public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction, params By[] markerSelectors);            
 ```
 
-
-(with property 'How' -  to define selector name and  'Using' - to put selector String itself)
-
-   * standard methods (if you want to use SeleniumDriver ExpectedConditions methods).
-
 #### Used PageObject Attributes
 
   * [[Marker] Attribute] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute). 
