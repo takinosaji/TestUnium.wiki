@@ -9,7 +9,8 @@
 
 ### What is PageObject
 
-PageObject - is one of core constructions of the framework, it is an abstraction, which is designed as a set of page elements and simple methods on them. 
+PageObject - is one of the core concepts of the framework.
+It is an abstraction, which is designed as a set of page elements and simple methods on them. 
 Have a look at the [Example PageObject](https://github.com/takinosaji/TestUnium/blob/master/demo/PageObjects/GitHubMainPage.cs)
 to see what is PageObject.
 
