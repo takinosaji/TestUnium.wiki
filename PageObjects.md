@@ -41,9 +41,9 @@ In order to access HTML-elements of a web page within your code you can use seve
 First and the most convenient one is about using *properties*, decorated with **FindsBy** attribute. In this case that properties will be initialized just after checking of page **Markers** during the creation of the page. 
 
 The page is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Extensions/SeleniumExtensions.cs): 
-'''cs
+```cs
 
-'''
+```
 
 
 
