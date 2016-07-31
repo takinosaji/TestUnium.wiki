@@ -1,9 +1,9 @@
 *An introduction to PageObjects.*
 
-### Main Parts
+### Table of content
 
   1. What is PageObject
-  2. How to create PageObject
+  2. Creating PageObjects
      * PageObject Attributes
   3. How to use PageObject
 
