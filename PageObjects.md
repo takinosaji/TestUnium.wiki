@@ -3,7 +3,7 @@
 ### Table of content
 
   1. [What is PageObject] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#what-is-pageobject)
-  2. [Creating PageObjects] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#creating-your-pageobjects)
+  2. [Anatomy of PageObject] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#creating-your-pageobjects)
      * [PageObject Attributes] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#used-pageobject-attributes)
   3. How to use PageObject 
 
@@ -12,7 +12,7 @@
 **PageObject** - is one of the core concepts of the framework.
 It is an abstraction, which is represented by a class, which plays role for the container of the HTML elements for certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
 
-### Creating your PageObjects
+### Anatomy of PageObject
 
 In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes :) ), which must be derived from [**PageObject**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Paging/PageObject.cs) class. This class gives you an access to:
   * [**Settings**]() of your test Context
@@ -41,7 +41,9 @@ public class GitHubMainPage : PageObject
 As you see on the example we have created simple PageObject class to describe [GitHub main page](https://github.com). 
 
 In order to access HTML-elements of a web page within your code you can use several approaches.
-First and the most convenient one is about using *properties*, decorated with **FindsBy** attribute. In this case these properties will be initialized just after checking of page **Markers** during the creation of the page. 
+First and the most convenient one is about using *properties*, decorated with **FindsBy** attribute (SignUpBtn property in our example). In this case these properties will be initialized just after checking of page **Markers** during the creation of the page. 
+The second approache is to define
+At least it is up to you how to provide an access to web elements, but you should keep in mide this features and the way the page is created.
 
 The page is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Extensions/SeleniumExtensions.cs): 
 ```cs
