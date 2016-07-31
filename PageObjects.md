@@ -54,7 +54,7 @@ At least it is up to you how to provide an access to web elements, but you shoul
 ### Markers
 **Markers** is a special mechanism that allows us to check that desired web page is actually displayed in the browser. As a part of *PageObject* class it is defined as a collection as an *IWebElement*s. You may specify as many *IWebElement*s as markers as you wish, but at least one.
 
-There are several ways to define Markers for PageObject. First one - by using [Marker](https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute) Attribute. 
+There are several ways to define Markers for PageObject. The first way- by using [MarkerAttribute](https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute)Attribute. 
  attributes. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, to verify that exactly needed page is uploaded.
 
 ### Names
