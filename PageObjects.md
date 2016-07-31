@@ -37,4 +37,8 @@ Have a look at the Example to see what is PageObject:
    }
 ```
 
-At the example we create our PageObject class to describe GitHub MainPage (https://github.com/). To describe elements you
+At the example we create our GitHubMainPage class to describe MainPage (https://github.com/). To describe HTML-elements  you can use:
+
+   * properties - in this way you create a property with IWebElement type and "FindsBy" attribute (with property 'How' -  to define selector name and  'Pattern' - to put selector String)
+
+   * standard methods (if you want to use SeleniumDriver ExpectedConditions methods).
