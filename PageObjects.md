@@ -13,7 +13,24 @@ PageObject - is one of the core concepts of the framework.
 It is an abstraction, which is represented by a class, which plays role as a container of the HTML - elements of certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
 Have a look at the Example to see what is PageObject:
 
+'''c#
+namespace PageObjects
+{
+    [Lazy]
+    [Name("GitHub main")]    
+    [Marker(How = How.XPath, Pattern = "//*[text() = 'Sign up for GitHub']")]
+    public class GitHubMainPage : PageObject
+    {
+        [FindsBy(How = How.XPath, Using = "//*[text() = 'Sign up for GitHub']")]
+        public IWebElement SignUpBtn { get; set; }
 
+        public IWebElement StikySignUpBtn()
+        {
+            return Driver.FindStickyElement(By.XPath("//*[text() = 'Sign up for GitHub']"));
+        }
+    }
+}
+'''
 
 ### Creating your PageObjects
 
