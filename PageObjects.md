@@ -19,8 +19,6 @@ In order to create PageObject you need to define your class (we advise you to na
 *Have a look at the Example to see what is PageObject:*
 
 ```cs
-   namespace PageObjects
-   {
        [Lazy]
        [Name("GitHub main")]    
        [Marker(How = How.XPath, Pattern = "//*[text() = 'Sign up for GitHub']")]
@@ -35,7 +33,6 @@ In order to create PageObject you need to define your class (we advise you to na
                return Driver.FindStickyElement(By.XPath("//*[text() = 'Sign up for GitHub']"));
            }
        }
-   }
 ```
 
 At the example we create our **GitHubMainPage class** to describe MainPage (https://github.com/). To describe HTML-elements  you can use:
