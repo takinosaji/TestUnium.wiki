@@ -3,18 +3,18 @@
 ### Table of content
 
   1. [What is PageObject] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#what-is-pageobject)
-  2. Creating PageObjects
+  2. [Creating PageObjects] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#creating-your-pageobjects)
      * PageObject Attributes
   3. How to use PageObject
 
 ### What is PageObject
 
 PageObject - is one of the core concepts of the framework.
-It is an abstraction, which is designed as a set of page elements and simple methods on them. 
-Have a look at the [Example PageObject](https://github.com/takinosaji/TestUnium/blob/master/demo/PageObjects/GitHubMainPage.cs)
-to see what is PageObject.
+It is an abstraction, which is represented by a class, which plays role as a container of the HTML - elements of certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
+Have a look at the Example to see what is PageObject:
+
+
 
 ### Creating your PageObjects
 
-To create PageObject you need to create your class (I advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which extends PageObject class of the framework. To describe
-
+To create PageObject you need to create your class (I advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which extends PageObject class of the framework. To describe elements
