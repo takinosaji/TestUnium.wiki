@@ -15,15 +15,15 @@ It is an abstraction, which is represented by a class, which plays role for the 
 ### Creating your PageObjects
 
 In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes :) ), which must be derived from [**PageObject**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Paging/PageObject.cs) class. This class gives you an access to:
-  * **[Settindg]**() of your test Context
+  * [**Settings**]() of your test Context
   * working *IWebDriver* instance 
-  * predefind WebDriver *Waits* (Small, Medium, Long)
+  * predefind *WebDriverWaits* (Small, Medium, Long)
 
 *Have a look at the Example to see what is PageObject:*
 
 ```cs
-[Lazy]
-[Name("GitHub main")]    
+//[Lazy] //optional
+//[Name("GitHub main")] //optional    
 [Marker(How = How.XPath, Pattern = "//*[text() = 'Sign up for GitHub']")]
 [Marker(How = How.XPath, Pattern = "//a[text() = 'Sign in']")]
 public class GitHubMainPage : PageObject
@@ -33,7 +33,7 @@ public class GitHubMainPage : PageObject
 
    public IWebElement StickySignUpBtn()
    {
-	   return Driver.FindStickyElement(By.XPath("//*[text() = 'Sign up for GitHub']"));
+        return Driver.FindStickyElement(By.XPath("//*[text() = 'Sign up for GitHub']"));
    }
 }
 ```
