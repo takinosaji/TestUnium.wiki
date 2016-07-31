@@ -18,7 +18,7 @@ To create PageObject you need to create your class (I advise you to name them ac
 
 Have a look at the Example to see what is PageObject:
 
-```c#
+```cs
    namespace PageObjects
    {
        [Lazy]
