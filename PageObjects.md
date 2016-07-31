@@ -54,8 +54,10 @@ At least it is up to you how to provide an access to web elements, but you shoul
 ### Markers
 **Markers** is a special mechanism that allows us to check that desired web page is actually displayed in the browser. As a part of *PageObject* class it is defined as a collection as an *IWebElement*s. You may specify as many *IWebElement*s as markers as you wish, but at least one.
 
-There are several ways to define Markers for PageObject. The first way- by using [MarkerAttribute](https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute)Attribute. 
- attributes. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, to verify that exactly needed page is uploaded.
+There are several ways to define Markers for PageObject. The first way - by using [MarkerAttribute] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute). For specifying multiple markers use multiple attributes.
+By this way we define markers for any instance of *PageObject* class if others are not passed as a parametr in _IWebDriver.**GetPage**_ method.
+The second approach is to pass required **Marker** selectors into *markerSelectors* parameter of one of _IWebDriver.**GetPage**_ extension methods. In this case all 
+
 
 ### Names
   * [Name] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) Attribute- sets an unique name of our PageObject, that will be used by the framework. If you don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
