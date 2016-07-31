@@ -43,8 +43,8 @@ At the example we create our GitHubMainPage class to describe MainPage (https://
 
    * standard methods (if you want to use SeleniumDriver ExpectedConditions methods).
 
-#### PageObject Attributes
+#### Used PageObject Attributes
 
   * [Marker] Attribut. 
-    Marker - is an unique web-page element, that we are looking for on the page when create an instance of oure PageObject       class, to check that needed page is uploaded.
-  *  [Name] Attribut
+    Marker - is an unique web-page element, that we are looking on the page when create an instance of our PageObject       class, to check that needed page is uploaded. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, verifying page is uploaded.
+  *  [Name] Attribut - sets an unique name of our PageObject, that will be used by the framework. If we don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
