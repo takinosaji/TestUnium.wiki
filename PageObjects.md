@@ -14,7 +14,7 @@ It is an abstraction, which is represented by a class, which plays role as a con
 
 ### Creating your PageObjects
 
-To create PageObject you need to create your class (I advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which extends PageObject class of the framework. To describe elements
+To create PageObject you need to create your class (I advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which extends PageObject class of the framework. 
 
 Have a look at the Example to see what is PageObject:
 
@@ -36,3 +36,5 @@ Have a look at the Example to see what is PageObject:
        }
    }
 ```
+
+At the example we create our PageObject class to describe GitHub MainPage (https://github.com/). To describe elements you
