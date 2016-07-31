@@ -9,7 +9,7 @@
 
 ### What is PageObject
 
-PageObject - is one of the core concepts of the framework.
+**PageObject** - is one of the core concepts of the framework.
 It is an abstraction, which is represented by a class, which plays role for the container of the HTML elements for certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
 
 ### Creating your PageObjects
