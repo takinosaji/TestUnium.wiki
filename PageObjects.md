@@ -39,8 +39,10 @@ Have a look at the Example to see what is PageObject:
 
 At the example we create our GitHubMainPage class to describe MainPage (https://github.com/). To describe HTML-elements  you can use:
 
-   * properties - in this way you create a property with IWebElement type and "FindsBy" attribute (with property 'How' -  to define selector name and  'Pattern' - to put selector String)
+   * properties - in this way you create a property with IWebElement type and "FindsBy" attribute (with property 'How' -  to define selector name and  'Using' - to put selector String itself)
 
    * standard methods (if you want to use SeleniumDriver ExpectedConditions methods).
 
 #### PageObject Attributes
+
+  * [Marker] Attribut. Marker - is an unique web-page element, that we are looking for on the page when create an instance of oure PageObject class to check that needed page is uploaded.
