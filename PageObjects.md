@@ -45,4 +45,4 @@ At the example we create our GitHubMainPage class to describe MainPage (https://
 
 #### PageObject Attributes
 
-  * [Marker] Attribut. Marker - is an unique web-page element, that we are looking for on the page when create an instance of oure PageObject class to check that needed page is uploaded.
+  * [Marker] Attribut. Marker - is an unique web-page element, that we are looking for on the page when create an instance of oure PageObject class, to check that needed page is uploaded.
