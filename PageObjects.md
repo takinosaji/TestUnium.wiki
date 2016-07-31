@@ -52,7 +52,7 @@ The second approache is to define *methods* which returns IWebElements. Inside t
 At least it is up to you how to provide an access to web elements, but you should keep in mide this features and the way the page is created.
 
 ### Markers
-*Markers* is a special mechanism that allows us to check that desired web page is actually displayed in the browser. As a part of *PageObject* class it is defined as a collection as an *IWebElement*s. You may specify as many *IWebElement*s as markers as you wish, but at least one.
+**Markers** is a special mechanism that allows us to check that desired web page is actually displayed in the browser. As a part of *PageObject* class it is defined as a collection as an *IWebElement*s. You may specify as many *IWebElement*s as markers as you wish, but at least one.
 
 
   [Marker] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute) Attribute. 
