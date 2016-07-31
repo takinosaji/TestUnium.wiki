@@ -51,15 +51,6 @@ First and the most convenient one is about using *properties*, decorated with **
 The second approache is to define *methods* which returns IWebElements. Inside this method you can instantiate IWebElement manualy, perform any cheks and than return that element (StickySignUpBtn method in our example).
 At least it is up to you how to provide an access to web elements, but you should keep in mide this features and the way the page is created.
 
-The page itself is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Extensions/SeleniumExtensions.cs): 
-```cs
-public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction = null, Boolean supressLoad = false, params By[] markerSelectors);         
-public TPageObject GetPage<TPageObject>(Boolean supressLoad);
-public TPageObject GetPage<TPageObject>(params By[] markerSelectors);      
-public TPageObject GetPage<TPageObject>(Boolean supressLoad, params By[] markerSelectors);           
-public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction, params By[] markerSelectors);            
-```
-
 #### Markers
   * [Marker] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute) Attribute. 
     *Marker* - a special mechanizm that allows us to check that needed page is actually displayed in the browser. It is defined as an unique web-page element, that we are looking on the page when create an instance of our PageObject class. We can decorate one PageObject class with several Markers attributes. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, to verify that exactly needed page is uploaded.
@@ -72,7 +63,16 @@ public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction,
 
 ### Instantiation of PageObjects
 
-In order to create an instance of PageObject write:
+The page itself is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Extensions/SeleniumExtensions.cs): 
+```cs
+public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction = null, Boolean supressLoad = false, params By[] markerSelectors);         
+public TPageObject GetPage<TPageObject>(Boolean supressLoad);
+public TPageObject GetPage<TPageObject>(params By[] markerSelectors);      
+public TPageObject GetPage<TPageObject>(Boolean supressLoad, params By[] markerSelectors);           
+public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction, params By[] markerSelectors);            
+```
+
+In our example:
 ```cs
 var gitHubPage = Driver.GetPage<GitHubMainPage>();
 ```
