@@ -30,6 +30,8 @@ In order to create PageObject you need to define a new class (don't forget to gi
 [Marker(How = How.XPath, Pattern = "//a[text() = 'Sign in']")]
 public class GitHubMainPage : PageObject
 {
+   public String LoginName;
+
    [FindsBy(How = How.XPath, Using = "//*[text() = 'Sign up for GitHub']")]
    public IWebElement SignUpBtn { get; set; }
 
