@@ -51,14 +51,14 @@ First and the most convenient one is about using *properties*, decorated with **
 The second approache is to define *methods* which returns IWebElements. Inside this method you can instantiate IWebElement manualy, perform any cheks and than return that element (StickySignUpBtn method in our example).
 At least it is up to you how to provide an access to web elements, but you should keep in mide this features and the way the page is created.
 
-#### Markers
+### Markers
   * [Marker] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute) Attribute. 
     *Marker* - a special mechanizm that allows us to check that needed page is actually displayed in the browser. It is defined as an unique web-page element, that we are looking on the page when create an instance of our PageObject class. We can decorate one PageObject class with several Markers attributes. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, to verify that exactly needed page is uploaded.
 
-#### Names
+### Names
   * [Name] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) Attribute- sets an unique name of our PageObject, that will be used by the framework. If you don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
 
-#### Lazy loading
+### Lazy loading
   * [Lazy] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute) Attribute - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
 
 ### Instantiation of PageObjects
