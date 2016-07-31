@@ -80,7 +80,7 @@ In order to create an instance of PageObject write:
 var gitHubPage = Driver.GetPage<GitHubMainPage>();
 ```
 
-To pass different data, that can be used in the certain pageObject instance you can use *lambda expressions*. Just create needed fields in your PageObject class before(LoginName field in our example).
+To pass different data, that can be used in the certain pageObject instance you can use *lambda expressions*. Just create needed fields in your PageObject class before (LoginName field in our example):
 ```cs
 var gitHubPage = Driver.GetPage<GitHubMainPage>(s => { s.LoginName = "LoginName"; });
 ```
