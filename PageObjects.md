@@ -53,10 +53,10 @@ At least it is up to you how to provide an access to web elements, but you shoul
 
 The page itself is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Extensions/SeleniumExtensions.cs): 
 ```cs
-public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction = null, Boolean supressMarkerCheck = false, params By[] markerSelectors);         
-public TPageObject GetPage<TPageObject>(Boolean supressMarkerCheck);
+public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction = null, Boolean supressLoad = false, params By[] markerSelectors);         
+public TPageObject GetPage<TPageObject>(Boolean supressLoad);
 public TPageObject GetPage<TPageObject>(params By[] markerSelectors);      
-public TPageObject GetPage<TPageObject>(Boolean supressMarkerCheck, params By[] markerSelectors);           
+public TPageObject GetPage<TPageObject>(Boolean supressLoad, params By[] markerSelectors);           
 public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction, params By[] markerSelectors);            
 ```
 
