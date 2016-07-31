@@ -13,7 +13,10 @@
     - [[Settings|Settings]]
     - [[Steps|Steps]]
     - [[Sessions|Sessions]]
-  - [[PageObjects|PageObjects]]
+  - **[[PageObjects|PageObjects]]**
+    - [[MarkerAttribute|MarkerAttribute]]
+    - [[LazyAttribute|LazyAttribute]]
+    - [[LazyAttribute|LazyAttribute]]
   - [[Steps|Steps]]
   - [[Sessions|Sessions]]
 * **Advanced usage**
