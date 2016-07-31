@@ -11,6 +11,11 @@
 
 PageObject - is one of the core concepts of the framework.
 It is an abstraction, which is represented by a class, which plays role as a container of the HTML - elements of certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
+
+### Creating your PageObjects
+
+To create PageObject you need to create your class (I advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which extends PageObject class of the framework. To describe elements
+
 Have a look at the Example to see what is PageObject:
 
 ```c#
@@ -31,7 +36,3 @@ Have a look at the Example to see what is PageObject:
        }
    }
 ```
-
-### Creating your PageObjects
-
-To create PageObject you need to create your class (I advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which extends PageObject class of the framework. To describe elements
