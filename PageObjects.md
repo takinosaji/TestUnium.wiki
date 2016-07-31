@@ -52,8 +52,11 @@ The second approache is to define *methods* which returns IWebElements. Inside t
 At least it is up to you how to provide an access to web elements, but you should keep in mide this features and the way the page is created.
 
 ### Markers
-  * [Marker] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute) Attribute. 
-    *Marker* - a special mechanizm that allows us to check that needed page is actually displayed in the browser. It is defined as an unique web-page element, that we are looking on the page when create an instance of our PageObject class. We can decorate one PageObject class with several Markers attributes. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, to verify that exactly needed page is uploaded.
+    *Markers* is a special mechanism that allows us to check that desired web page is actually displayed in the browser. As a part of *PageObject* class it is defined as a collection as an *IWebElement*s. You may specify as many *IWebElement*s as markers as you wish, but at least one.
+
+
+  [Marker] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute) Attribute. 
+ attributes. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, to verify that exactly needed page is uploaded.
 
 ### Names
   * [Name] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) Attribute- sets an unique name of our PageObject, that will be used by the framework. If you don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
