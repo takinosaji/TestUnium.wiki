@@ -65,6 +65,7 @@ By this way we define *Markers* for any instance of **PageObject** class if othe
   * [Name] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) Attribute- sets an unique name of our PageObject, that will be used by the framework. If you don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
 
 ### Lazy loading
+Usually we are checking presents of Markers and load web elements at the same moment of creation of an instance of PageObject class. But if we don't want to do this we can use **Lazy loading**.
   * [Lazy] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute) Attribute - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
 
 ## Instantiation of PageObjects
