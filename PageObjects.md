@@ -7,7 +7,7 @@
      * Markers
      * Names
      * Lazy loading
-  3. [Instantiation of PageObjects] ()
+  3. [Instantiation of PageObjects] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#instantiation-of-pageobjects)
 
 ### What is PageObject
 
