@@ -14,7 +14,7 @@ It is an abstraction, which is represented by a class, which plays role for the 
 
 ### Creating your PageObjects
 
-In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes:) ), which must be derived from **PageObject class** of the framework. 
+In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes :) ), which must be derived from **[PageObject]** (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Paging/PageObject.cs) of the framework. 
 
 *Have a look at the Example to see what is PageObject:*
 
