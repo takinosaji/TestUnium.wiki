@@ -16,7 +16,7 @@
   - **[[PageObjects|PageObjects]]**
     - [[MarkerAttribute|MarkerAttribute]]
     - [[LazyAttribute|LazyAttribute]]
-    - [[LazyAttribute|LazyAttribute]]
+    - [[NameAttribute|NameAttribute]]
   - [[Steps|Steps]]
   - [[Sessions|Sessions]]
 * **Advanced usage**
