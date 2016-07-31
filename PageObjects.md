@@ -38,16 +38,19 @@ public class GitHubMainPage : PageObject
 }
 ```
 
-As you see on the example we create our **GitHubMainPage class** to describe MainPage (https://github.com/). 
+As you see on the example we have created simple PageObject class to describe [GitHub main page](https://github.com). 
 
 In order to access HTML-elements of a web page within your code you can use several approaches.
-First and the most convenient one is about using *properties*, decorated with **FindsBy** attribute. In this case that properties will be initialized just after checking of page **Markers** during the creation of the page. 
+First and the most convenient one is about using *properties*, decorated with **FindsBy** attribute. In this case these properties will be initialized just after checking of page **Markers** during the creation of the page. 
 
 The page is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Extensions/SeleniumExtensions.cs): 
 ```cs
-
+public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction = null, Boolean supressMarkerCheck = false, params By[] markerSelectors);         
+public TPageObject GetPage<TPageObject>(Boolean supressMarkerCheck);
+public TPageObject GetPage<TPageObject>(params By[] markerSelectors);      
+public TPageObject GetPage<TPageObject>( Boolean supressMarkerCheck, params By[] markerSelectors);           
+public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction, params By[] markerSelectors);            
 ```
-
 
 
 (with property 'How' -  to define selector name and  'Using' - to put selector String itself)
