@@ -54,7 +54,7 @@ The page itself is created by using several extension methods of our Framework, 
 public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction = null, Boolean supressMarkerCheck = false, params By[] markerSelectors);         
 public TPageObject GetPage<TPageObject>(Boolean supressMarkerCheck);
 public TPageObject GetPage<TPageObject>(params By[] markerSelectors);      
-public TPageObject GetPage<TPageObject>( Boolean supressMarkerCheck, params By[] markerSelectors);           
+public TPageObject GetPage<TPageObject>(Boolean supressMarkerCheck, params By[] markerSelectors);           
 public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction, params By[] markerSelectors);            
 ```
 
