@@ -14,9 +14,9 @@ It is an abstraction, which is represented by a class, which plays role for the 
 
 ### Creating your PageObjects
 
-In order to create PageObject you need to define your class (we advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which must be derived from **PageObject** class of the framework. 
+In order to create PageObject you need to define your class (we advise you to name them according to the described page, for ex. 'LoginPage', 'HomePage', 'ContactDetailsPage' etc.), which must be derived from **PageObject class** of the framework. 
 
-Have a look at the Example to see what is PageObject:
+*Have a look at the Example to see what is PageObject:*
 
 ```cs
    namespace PageObjects
