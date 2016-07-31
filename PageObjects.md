@@ -60,16 +60,16 @@ public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction,
 
 #### Markers
 
-  * [[Marker] Attribute] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute). 
+  * [[Marker]] (https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute) Attribute. 
     Marker - is an unique web-page element, that we are looking on the page when create an instance of our PageObject       class, to check that needed page is uploaded. We can put several Markers in the one PageObject class. If we don't use this attribute, than after creating an instance of our PageObject it's desirable to have and to call another method, verifying page is uploaded.
 
 #### Names
 
-  * [[Name] Attribute] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) - sets an unique name of our PageObject, that will be used by the framework. If we don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
+  * [[Name]] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute)Attribute- sets an unique name of our PageObject, that will be used by the framework. If we don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
 
 #### Lazy loading
 
-  * [[Lazy] Attribute] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute) - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
+  * [[Lazy]] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute)Attribute - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
 
 ### Instantiation of PageObjects
 
