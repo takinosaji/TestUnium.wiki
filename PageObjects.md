@@ -3,9 +3,11 @@
 ### Table of content
 
   1. [What is PageObject] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#what-is-pageobject)
-  2. [Anatomy of PageObject] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#creating-your-pageobjects)
-     * [PageObject Attributes] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#used-pageobject-attributes)
-  3. How to use PageObject 
+  2. [Anatomy of PageObject] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#anatomy-of-pageobject)
+     * Markers
+     * Names
+     * Lazy loading
+  3. [Instantiation of PageObjects] ()
 
 ### What is PageObject
 
