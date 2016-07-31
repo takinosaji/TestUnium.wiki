@@ -24,6 +24,7 @@ Have a look at the Example to see what is PageObject:
        [Lazy]
        [Name("GitHub main")]    
        [Marker(How = How.XPath, Pattern = "//*[text() = 'Sign up for GitHub']")]
+       [Marker(How = How.XPath, Pattern = "//a[text() = 'Sign in']")]
        public class GitHubMainPage : PageObject
        {
            [FindsBy(How = How.XPath, Using = "//*[text() = 'Sign up for GitHub']")]
