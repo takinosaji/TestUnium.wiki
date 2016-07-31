@@ -7,7 +7,7 @@ Specifying this attribute you instruct the framework to suppress checking for pr
 var somePage = Driver.GetPage<SomePageType>();
 ```
 
-In case of using lazy loading of a page don`t forget to call next method before using it.
+In case of using lazy loading of a page don`t forget to call next method before using it:
 ```cs
 somePage.Load();
 ```
