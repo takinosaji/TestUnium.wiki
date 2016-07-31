@@ -14,25 +14,28 @@ It is an abstraction, which is represented by a class, which plays role for the 
 
 ### Creating your PageObjects
 
-In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes :) ), which must be derived from [**PageObject**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Paging/PageObject.cs) of the framework. 
+In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes :) ), which must be derived from [**PageObject**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Paging/PageObject.cs) class. This class gives you an access to:
+  * **[Settindg]**() of your test Context
+  * working *IWebDriver* instance 
+  * predefind WebDriver *Waits* (Small, Medium, Long)
 
 *Have a look at the Example to see what is PageObject:*
 
 ```cs
-       [Lazy]
-       [Name("GitHub main")]    
-       [Marker(How = How.XPath, Pattern = "//*[text() = 'Sign up for GitHub']")]
-       [Marker(How = How.XPath, Pattern = "//a[text() = 'Sign in']")]
-       public class GitHubMainPage : PageObject
-       {
-           [FindsBy(How = How.XPath, Using = "//*[text() = 'Sign up for GitHub']")]
-           public IWebElement SignUpBtn { get; set; }
+[Lazy]
+[Name("GitHub main")]    
+[Marker(How = How.XPath, Pattern = "//*[text() = 'Sign up for GitHub']")]
+[Marker(How = How.XPath, Pattern = "//a[text() = 'Sign in']")]
+public class GitHubMainPage : PageObject
+{
+   [FindsBy(How = How.XPath, Using = "//*[text() = 'Sign up for GitHub']")]
+   public IWebElement SignUpBtn { get; set; }
 
-           public IWebElement StickySignUpBtn()
-           {
-               return Driver.FindStickyElement(By.XPath("//*[text() = 'Sign up for GitHub']"));
-           }
-       }
+   public IWebElement StickySignUpBtn()
+   {
+	   return Driver.FindStickyElement(By.XPath("//*[text() = 'Sign up for GitHub']"));
+   }
+}
 ```
 
 As you see on the example we create our **GitHubMainPage class** to describe MainPage (https://github.com/). 
