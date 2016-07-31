@@ -6,3 +6,4 @@ Specifying this attribute you instruct the framework to suppress checking for pr
 ```cs
  var somePage = Driver.GetPage<SomePageType>();
 ```
+The goal of creating such an opportunity for user is predefined by necessity create instances of your page object classes before related web page will be presented in your browser tab.
