@@ -61,7 +61,7 @@ By this way we define *Markers* for any instance of **PageObject** class if othe
 * The second approach is to pass required **Marker** selectors into *markerSelectors* parameter of one of _IWebDriver.**GetPage**_ extension methods. In this case all **Markers** defined by attributes are ignored. This way opens an opportunity to have different **Markers** per instance of single **PageObject** class. This may seem frustrating on a first glance, because, as we prompted, **Markers** are unique signs of a web page. But if we will think about multi-language and country localized web pages, it comes clear that the same semantic _HTML_ elements on a page may have different content (attributes, text) . For instance the same "main page" of some "www.super-site.com" for Russian Federation (/ru) will have different title or text of paragraphs, headers, etc. from Polish (/pl) version. And all this unique culture related elements could serve as **Markers** in our code.
 
 ### Lazy loading
-Usually we are checking presense of Markers and load web elements at the same moment of creation of an instance of PageObject class. But if we don't want to do this we can use **Lazy loading**.
+Usually we are checking presence of Markers and load web elements at the same moment of creation of an instance of PageObject class. But if we don't want to do this we can use **Lazy loading**.
   * [Lazy] (https://github.com/takinosaji/TestUnium/wiki/LazyAttribute) Attribute - lets us to create an instance of the PageObject, without checking for presence of elements defined as Markers.
 
 ### Names
