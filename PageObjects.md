@@ -21,7 +21,7 @@ In order to create PageObject you need to define a new class (don't forget to gi
   * Current *IWebDriver* instance of your test context
   * Predefined *WebDriverWaits* (Small, Medium, Long) bound to current *IWebDriver*
 
-*Have a look at the Example to see what is PageObject:*
+Have a look at the example of simple **PageObject**:
 ```cs
 //[Lazy] //optional
 //[Name("GitHub main")] //optional    
