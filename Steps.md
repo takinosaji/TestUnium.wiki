@@ -30,4 +30,6 @@ public class Login : BaseStep
     }
 ```
 
-## Instantiation of Steps
+There is also a possibility to create a Step, which will return any type object. For this you should derive your Step class from WebDriverStep<T>, where <T> - object type you want to return from step execution.
+
+## Instantiation of Steps 
