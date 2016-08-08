@@ -46,7 +46,7 @@ As you see on the example we have created simple PageObject class to describe [G
 In order to access HTML-elements of a web page within your code you can use several approaches.
 - First and the most convenient one is about using *properties*, decorated with **FindsBy** attribute (SignUpBtn property in our example). In this case these properties will be initialized just after checking of page **Markers** during the creation of the page. 
 - The second approache is to define *methods* which returns IWebElements. Inside this method you can instantiate IWebElement manualy, perform any cheks and than return that element (StickySignUpBtn method in our example).
-At least it is up to you how to provide an access to web elements, but you should keep in mide this features and the way the page is created.
+At least it is up to you how to provide an access to web elements, but you should keep in mind this features together with the flow of creation of the instance of **PageObject**.
 
 ### Markers
 **Markers** is a special mechanism that allows us to check that desired web page is actually displayed in the browser. As a part of *PageObject* class it is defined as a collection as an *IWebElement*s. You may specify as many *IWebElement*s as markers as you wish, but at least one.
