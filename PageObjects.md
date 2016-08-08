@@ -18,11 +18,10 @@ It is an abstraction, which is represented by a class, which plays role for the 
 
 In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes :) ), which must be derived from [**PageObject**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Paging/PageObject.cs) class. This class gives you an access to:
   * [*Settings*]() of your test Context
-  * working *IWebDriver* instance 
-  * predefind *WebDriverWaits* (Small, Medium, Long)
+  * Current *IWebDriver* instance of your test context
+  * Predefined *WebDriverWaits* (Small, Medium, Long) bound to current *IWebDriver*
 
 *Have a look at the Example to see what is PageObject:*
-
 ```cs
 //[Lazy] //optional
 //[Name("GitHub main")] //optional    
