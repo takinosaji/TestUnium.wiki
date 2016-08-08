@@ -11,11 +11,10 @@
 
 ## What is PageObject
 
-**PageObject** - is one of the core concepts of the framework.
+**PageObject** - is one of the core concepts of **TestUnium.Selenium** module of our framework.
 It is an abstraction, which is represented by a class, which plays role for the container of the HTML elements for certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
 
 ## Anatomy of PageObject
-
 In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes :) ), which must be derived from [**PageObject**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Paging/PageObject.cs) class. This class gives you an access to:
   * [*Settings*]() of your test Context
   * Current *IWebDriver* instance of your test context
