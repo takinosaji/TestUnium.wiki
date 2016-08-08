@@ -30,6 +30,21 @@ public class Login : BaseStep
     }
 ```
 
-There is also a possibility to create a Step, which will return any type object. For this you should derive your Step class from WebDriverStep<T>, where <T> - object type you want to return from step execution.
+There is also a possibility to create a Step, which will return any type object. For this you should derive your Step class from *WebDriverStep<T>*, where *<T>* - object type you want to return from step execution. Of course, don't forget to initialize custom *Settings*.
+See example:
+```cs
+public class CreateUser: WebDriverStep<int>
+    {
+         public CustomSettings MySettings => (CustomSettings)Settings; 
+
+         public override void int Execute()
+        {   
+            var adminPage = Driver.GetPage<AdminPage >();
+            adminPage.UserNameField.SendKeys(MySettings.UserName);
+            mainPage.UserPasswordField.SendKeys(MySettings.Password);
+            return mainPage.GetUserId; 
+        }
+    }
+```
 
 ## Instantiation of Steps 
