@@ -71,7 +71,7 @@ Usually we are checking presence of Markers and load web elements at the same mo
 
 ## Instantiation of PageObjects
 
-The page itself is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Extensions/SeleniumExtensions.cs): 
+The page itself is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Extensions/SeleniumExtensions.cs): 
 ```cs
 public TPageObject GetPage<TPageObject>(Action<TPageObject> pageTransformAction = null, Boolean supressLoad = false, params By[] markerSelectors);         
 public TPageObject GetPage<TPageObject>(Boolean supressLoad);
