@@ -49,3 +49,5 @@ public class CreateUser: WebDriverStep<int>
 ```
 
 ## Instantiation of Steps 
+
+To create an instance of the Step in your *Test method*
