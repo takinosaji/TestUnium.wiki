@@ -15,11 +15,11 @@ As you can see in example and you will see more in code MarkerAttribute awaits m
 
 By specifying this attribute you are instructing the framework to check for presence of elements defined as **Markers** for particular page at the moment of it creation using _IWebDriver.**GetPage**_ extension methods.
 
+You can decorate your class with several MarkersAttributes as it is shown on example in order to specify set of Markers for a PageObject. 
+
 At the same time multiple reloads of framework IWebDriver.**GetPage**_ extension methods allow you skip loading of markers and property based _WebElements_ to your page at the moment of instantiation of the object. Use 
 ```cs
 public TPageObject GetPage<TPageObject>(Boolean suppressLoading)
 public TPageObject GetPage<TPageObject>(Boolean suppressLoading, params By[] markerSelectors)
 ```
 methods with passing **true** to `supressLoading` parameter to archive such behavior.
-
-You can decorate your class with several MarkersAttributes as it is shown on example. 
