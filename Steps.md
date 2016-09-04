@@ -58,7 +58,7 @@ public void SomeTestMethod()
 
 There is also a possibility to create a Step, which will return any type object. In this case you should derive your Step class from *WebDriverStep\<T\>*, where *\<T\>* - object type you want to return from step execution. Of course, don't forget to initialize custom *Settings*.
 
-See example, where yu want step to return user ID after user is created:
+See example, where you want step to return user ID after user is created:
 ```cs
 public class CreateUser: WebDriverStep<int>
     {
