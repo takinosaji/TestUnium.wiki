@@ -29,10 +29,36 @@ public class Login : BaseStep
         }
     }
 ```
+If you want to pass some data in the step you can use lambda expressions. For example, you create user with unique name and password. In this case you provide lambda expressions while instantiate the step.
+
+```cs
+public class CreateUser: BaseStep 
+    {
+         String userName = UserName;
+         String password = Password;
+
+         public override void Execute()
+        {   
+            var adminPage = Driver.GetPage<AdminPage >();
+            adminPage.UserNameField.SendKeys(userName);
+            adminPage.UserPasswordField.SendKeys(password);
+        }
+    }
+```
+Instantiating this step:
+```cs
+public void SomeTestMethod()
+        {
+            Do<CreateUser>(s => { 
+                   s.UserName= "user1";
+                   s.Password= "password1";
+            });
+        }
+```
 
 There is also a possibility to create a Step, which will return any type object. In this case you should derive your Step class from *WebDriverStep\<T\>*, where *\<T\>* - object type you want to return from step execution. Of course, don't forget to initialize custom *Settings*.
 
-See example:
+See example, where yu want step to return user ID after user is created:
 ```cs
 public class CreateUser: WebDriverStep<int>
     {
