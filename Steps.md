@@ -50,4 +50,12 @@ public class CreateUser: WebDriverStep<int>
 
 ## Instantiation of Steps 
 
-To create an instance of the Step in your *Test method*
+To create an instance of the Step in your *Test method* you should pass your step class in the method *Do<>()*.
+See example:
+
+```cs
+public void TestMethod()
+        {
+            Do<Login>();
+        }
+```
