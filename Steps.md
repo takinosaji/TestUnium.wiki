@@ -85,3 +85,5 @@ public void TestMethod()
             Do<Login>();
         }
 ```
+
+To create an instance of the Step, which return data you should pass the type of returning object in the method *Do*, see example:
