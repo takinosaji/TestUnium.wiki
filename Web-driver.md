@@ -55,7 +55,7 @@ Have a look at the example of **Web driver attribute class**:
 In order to initialize CustomDriverAttribute, that will be used in the Tests you should declare an attribute before every *Test Class*:
 
 ```cs
-[CustomDriver]
+[CustomDriver] // [CustomDriver] == [CustomDriverAttribute]
 public class SomeTest : BaseTest
     {
         [Fact]
