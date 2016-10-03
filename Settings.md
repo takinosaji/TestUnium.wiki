@@ -9,7 +9,7 @@ In order to create Settings you need to define a new class, which must be derive
 
 Have a look at the example of simple **Settings class**:
 ```cs
-public class TestProjectSettings : IWebSettings
+public class CustomSettings: IWebSettings
     {
         public void PostDeserializationAction()
         {           
