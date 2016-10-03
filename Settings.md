@@ -2,7 +2,7 @@
 
 ## What is Settings
 
-**Settings** - it is the customization class of the testing project, which consists of the custom data that can be used in the tests, Steps and PageObjects.
+**Settings** - it is the customization class of the testing project, which consists of the custom static data that can be used in the tests, Steps and PageObjects.
 
 ## Anatomy of Settings
 In order to create Settings you need to define a new class, which must be derived from *IWebSettings* interface. This interface already has basic properties, but you can add your other properties in your class as many as you need.
