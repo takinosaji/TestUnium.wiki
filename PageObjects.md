@@ -4,9 +4,9 @@
 
   1. [What is PageObject] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#what-is-pageobject)
   2. [Anatomy of PageObject] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#anatomy-of-pageobject)
-     * Markers
-     * Names
-     * Lazy loading
+     * [Markers](https://github.com/takinosaji/TestUnium/wiki/MarkerAttribute)
+     * [Names](https://github.com/takinosaji/TestUnium/wiki/NameAttribute)
+     * [Lazy loading](https://github.com/takinosaji/TestUnium/wiki/LazyAttribute)
   3. [Instantiation of PageObjects] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#instantiation-of-pageobjects)
 
 ## What is PageObject
