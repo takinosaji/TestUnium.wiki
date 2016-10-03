@@ -34,3 +34,15 @@ public class TestProjectSettings : IWebSettings
         public string AnotherUrl { get; set; } //this property added by me     
     }
 ```
+
+## Instantiation of Settings
+
+In order to initialize custom Settings, that will be used in the Steps you should initialize them in every your Step class, derived from the *WebDriverStep*:
+
+```cs
+public abstract class BaseStep : WebDriverStep
+    {
+        public CustomSettings MySettings => (CustomSettings)Settings;
+    }
+```
+
