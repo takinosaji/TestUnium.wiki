@@ -1,0 +1,36 @@
+*An introduction to Settings.*
+
+## What is Settings
+
+**Settings** - it is the customization class of the testing project, which consist of the custom data that can be used in the Steps and PageObjects.
+
+## Anatomy of Settings
+In order to create Settings you need to define a new class, which must be derived from IWebSettings interface. This interface already has basic properties, but you can add your other properties in your class as many as you need.
+
+Have a look at the example of simple Settings class:
+```cs
+public class TestProjectSettings : IWebSettings
+    {
+        public void PostDeserializationAction()
+        {           
+            MainUrl = "http://main.url";       
+            AnotherUrl = "http://another.url.for.tests";
+            ChromeDriverPath = "C:/PathToChromeDriver";
+            IeDriverPath = "C:/PathToIEDriver";          
+        }
+
+        public string MainUrl { get; set; }
+        public bool MakeScreenshotOnError { get; set; }
+        public string ScreenshotSystemPath { get; set; }
+        public string ScreenshotUrlPath { get; set; }
+        public int ScreenshotFolderCapacity { get; set; }
+        public string LogSystemPath { get; set; }
+        public string LogUrlPath { get; set; }
+        public int LogFolderCapacity { get; set; }
+        public string WebAppUrl { get; set; }
+        public string ChromeDriverPath { get; set; }
+        public string IeDriverPath { get; set; }
+
+        public string AnotherUrl { get; set; } //this property added by me     
+    }
+```
