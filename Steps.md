@@ -87,3 +87,10 @@ public void TestMethod()
 ```
 
 To create an instance of the Step, which return data you should pass the type of returning object in the method *Do*, see example:
+
+```cs
+public void TestMethodWithReturningDataFromTheStep()
+        {
+            var newUserID = Do<CreateUser, int>();
+        }
+```
