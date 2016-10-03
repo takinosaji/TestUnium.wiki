@@ -1,0 +1,67 @@
+*An introduction to Web driver.*
+
+## What is Web driver
+
+**Web driver** attribute - it is the customization attribute for *Selenium-WebDriver*, that allows you to set up any options and capabilities for driver while creating Web driver instance.
+
+By default **TestUnium** framework provides you with basic instantiation of Selenium Web Driver, so, if you want to use additional settings, you should create custom *Web driver* attribute.
+
+## Anatomy of Web driver
+In order to create Web driver attribute you need to define a new class, which must be derived from *WebDriverAttribute* interface. 
+Have a look at the example of **Web driver attribute class**:
+
+```cs
+ public class CustomDriverAttribute : WebDriverAttribute
+    {
+        public override void Customize(WebDriverDrivenTest context)
+        {
+            var settings = context.SettingsOfType<CustomSettings>();
+            switch (context.Browser)
+            {
+                case Browser.Firefox:
+                    context.Driver = GetFirefoxDriver();
+                    break;
+                case Browser.Chrome:
+                    var options = new ChromeOptions();
+                    options.AddArgument("no-sandbox");
+                    context.Driver = new ChromeDriver(settings.ChromeDriverPath, options);
+                    break;
+                case Browser.InternetExplorer:
+                    var optionsIe = new InternetExplorerOptions();            
+                    context.Driver = new InternetExplorerDriver(
+                            InternetExplorerDriverService.CreateDefaultService(settings.IeDriverPath), optionsIe);
+                    break;
+                default:
+                    context.Driver = GetFirefoxDriver();
+                    break;
+            }
+
+            context.SmallWait = new WebDriverWait(context.Driver, TimeSpan.FromSeconds(3));
+            context.MediumWait = new WebDriverWait(context.Driver, TimeSpan.FromSeconds(10));
+            context.LongWait = new WebDriverWait(context.Driver, TimeSpan.FromSeconds(30));
+        }
+
+        public IWebDriver GetFirefoxDriver()
+        {
+            var ffBinary = new FirefoxBinary("C:\\Program Files\\Mozilla Firefox\\firefox.exe");
+            var firefoxProfile = new FirefoxProfile();
+            return new FirefoxDriver(ffBinary, firefoxProfile);
+        }
+    }
+```
+
+## Instantiation of Web driver
+
+In order to initialize CustomDriverAttribute, that will be used in the Tests you should declare an attribute before every *Test Class*:
+
+```cs
+[CustomDriver]
+public class SomeTest : BaseTest
+    {
+        [Fact]
+        public void TestLogin()
+        {
+           ...                  
+        }
+    }
+```
