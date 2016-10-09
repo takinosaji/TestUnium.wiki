@@ -18,7 +18,6 @@
   - **[[Customization|Customization]]**
     - [[Web driver|Customization of Selenium WebDriver]]
     - [[Settings|Settings]]
-    - [[Steps|Steps]]
     - [[Sessions|Sessions]]
   - **[[PageObjects|PageObjects]]**
     - [[MarkerAttribute|MarkerAttribute]]
