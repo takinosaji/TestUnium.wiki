@@ -10,9 +10,11 @@
       - [[1.1.1|1.1.1]]
       - [[1.1.3|1.1.3]]
       - [[1.1.4|1.1.4]]
+      - [[1.1.5|1.1.5]]
     - **TestUnium.Selenium**
       - [[1.0.1|1.0.1]]
       - [[1.0.2|1.0.2]]
+      - [[1.0.3|1.0.3]]
 * **Operation manual**
   - [[Get started|Get started]]
   - **[[Customization|Customization]]**
