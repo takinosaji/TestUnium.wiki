@@ -1,13 +1,10 @@
 *An introduction to customization of Selenium WebDriver.*
 
-## What is Web driver
+**WebDriver** attribute - it is the customization attribute for *Selenium WebDriver*, that allows you to set up any options and capabilities for driver while creating WebDriver instance.
 
-**Web driver** attribute - it is the customization attribute for *Selenium-WebDriver*, that allows you to set up any options and capabilities for driver while creating Web driver instance.
+By default **TestUnium** framework provides you with basic customization of Selenium [WebDriver](https://github.com/takinosaji/TestUnium/blob/master/src/TestUnium.Selenium/WebDriving/WebDriverAttribute.cs), so, if you want to use your own WebDriver, you should create custom *WebDriver* attribute.
 
-By default **TestUnium** framework provides you with basic customization of Selenium [Web Driver](https://github.com/takinosaji/TestUnium/blob/master/src/TestUnium.Selenium/WebDriving/WebDriverAttribute.cs), so, if you want to use your own Web Driver, you should create custom *Web driver* attribute.
-
-## Anatomy of Web driver
-In order to create Web driver attribute you need to define a new class, which must be derived from *WebDriverAttribute* interface. 
+In order to create WebDriver attribute you need to define a new class, which must be derived from *WebDriverAttribute* interface. 
 Have a look at the example of **Web driver attribute class**:
 
 ```cs
