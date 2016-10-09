@@ -16,7 +16,7 @@
 * **Operation manual**
   - [[Get started|Get started]]
   - **[[Customization|Customization]]**
-    - [[Web driver|Web driver]]
+    - [[Web driver|Customization of Selenium WebDriver]]
     - [[Settings|Settings]]
     - [[Steps|Steps]]
     - [[Sessions|Sessions]]
