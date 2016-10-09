@@ -5,7 +5,7 @@
 By default **TestUnium** framework provides you with basic customization of Selenium [WebDriver](https://github.com/takinosaji/TestUnium/blob/master/src/TestUnium.Selenium/WebDriving/WebDriverAttribute.cs), so, if you want to use your own WebDriver, you should create custom *WebDriver* attribute.
 
 In order to create WebDriver attribute you need to define a new class, which must be derived from *WebDriverAttribute* interface. 
-Have a look at the example of **Web driver attribute class**:
+Have a look at the example of **WebDriver attribute** class:
 
 ```cs
  public class CustomDriverAttribute : WebDriverAttribute
