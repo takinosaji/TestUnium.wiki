@@ -1,4 +1,4 @@
-*An introduction to Web driver.*
+*An introduction to customization of Selenium WebDriver.*
 
 ## What is Web driver
 
