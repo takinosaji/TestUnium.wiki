@@ -1,4 +1,4 @@
-### v. 1.0.0
+# v. 1.0.0
 ##New features##
 - New  **GetPage** extension method reloads added. They allow now overwrite predefined markers and suppress marker validation for a particular PageObject.
 
