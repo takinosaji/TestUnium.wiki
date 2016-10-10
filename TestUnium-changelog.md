@@ -1,5 +1,5 @@
 ##v. 1.1.1##
-##Changes to existing features##
+###Changes to existing features###
 - This is first release version of TestUnium as module without logic related to **_Selemium WebDriver_**. As we plan to use TestUnium in combination with various testing frameworks and scenarios we need to keep straight and clean modular structure of a framework for better and convenient usage, easy distribution, etc.
 - **StepExecutionResult** enum was removed. Instead of using it use **StepState** enum.
 
