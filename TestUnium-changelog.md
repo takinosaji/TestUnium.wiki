@@ -4,6 +4,7 @@
    - **SettingsDrivenStep** which inherits from **KernelDrivenStep** and contains ISettings property with current settings instance injected.
    - **KernelDrivenStep** which contains _Ninject IKernel_ property with current working IKernel for a current test class instance injected.
  - IStep interface and its implementations were extended with virtual empty method `void PreExecute()` which may be overridden and used for containing any service logic being invoked before **Execute **method. Typical usage of this method to contain step validation logic and any conditions which must me ensured for planned execution of step. Since steps are resolved via IoC container and data is passed via delegates in **Do** method it is very easy to forget supply step with required data while using it. That is why architect of a step must have a place for validation of step class members.
+ - [RequiredAttribute](https://msdn.microsoft.com/en-us/library/system.componentmodel.dataannotations.requiredattribute(v=vs.110).aspx)
 
 ###Changes to existing features###
 - Small internal refactoring was performed for optimizing internal code structure.
