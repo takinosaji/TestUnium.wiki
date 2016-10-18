@@ -9,6 +9,16 @@
 
 ## v. 1.0.2##
 
-##Changes to existing features##
+###Changes to existing features###
 - License changed from **GNU GPL V3** to **Apache 2.0**
 - Usage of Selenium _WebDriver.Close_ method inside framework was replaced by _WebDriver.Quit_ method since the last one properly disposes WebDriver.
+
+## v. 1.0.1##
+
+###New features###
+- This is initial release version of TestUnium.Selenium module which contains logic of working with Selemium WebDriver separated from core assembly. As we plan to use TestUnium in combination with various testing frameworks and scenarios we  need to keep straight and clean modular structure of a framework for better and convenient usage, easy distribution, etc.
+- Possibility to set multiple markers to **PageObject** added. Marker resolution mechanism inside PageObjects is improved.
+- New _IWebDriver.**GetPage**_ extension method overloads added. New methods allow to pass right another markers to the instance of **PageObject**, suppress IWebElements declared as properties being initialized and markers being checked.
+
+###Changes to existing features###
+- Namespace hierarchy was changed for many entities. To fix existing code just fix using directives when needed or remove old one and let ReSharper or any other tool to add new ones automatically.
