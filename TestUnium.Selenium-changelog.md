@@ -1,5 +1,4 @@
 ##v. 1.0.4##
-
 ###New features###
 - **MakeScreenshot** method is now available inside **WebDriverStep** classes.
 - New prebuild **StepModule** **TestUnium.Selenium.Stepping.Modules.MakeScreenshotOnFailure** added. This module will do screenshots upon failer in a step. Works regardless whether it is real step or **FakeStep** and with any ExceptionHandlingMode of a step.
@@ -8,7 +7,6 @@
 - Fixed bug with exception during creating of screenshot from _IWebDriver_ by using **IWebDriverDrivenTest.MakeScreenshot** method.
 
 ##v. 1.0.3##
- 
 ###Changes to existing features###
 - Small internal refactoring was performed for optimizing internal code structure.
 - Declaration of screenshot-related properties were moved from **ISettings** to **IWebSettings**.
@@ -23,7 +21,6 @@
 - Usage of Selenium _WebDriver.Close_ method inside framework was replaced by _WebDriver.Quit_ method since the last one properly disposes WebDriver.
 
 ##v. 1.0.1##
-
 ###New features###
 - This is initial release version of TestUnium.Selenium module which contains logic of working with Selemium WebDriver separated from core assembly. As we plan to use TestUnium in combination with various testing frameworks and scenarios we  need to keep straight and clean modular structure of a framework for better and convenient usage, easy distribution, etc.
 - Possibility to set multiple markers to **PageObject** added. Marker resolution mechanism inside PageObjects is improved.
