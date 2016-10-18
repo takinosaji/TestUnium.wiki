@@ -7,9 +7,6 @@
   - **Release notes**
     - [[TestUnium| TestUnium changelog]]
     - [[TestUnium.Selenium | TestUnium.Selenium changelog]]
-      - [[1.0.1|1.0.1]]
-      - [[1.0.2|1.0.2]]
-      - [[1.0.3|1.0.3]]
 * **Operation manual**
   - [[Get started|Get started]]
   - **[[Customization|Customization]]**
