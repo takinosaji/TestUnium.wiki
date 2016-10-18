@@ -1,3 +1,7 @@
+##v. 1.1.6##
+###Changes to existing features###
+- **IStep** interface was extended by **IStepExecutor Executor** property. It will be actively used by framework itself but you can also use it for retrieving of an instance of test class or step class which have invoked current step.
+
 ##v. 1.1.5##
 ###New features###
  - New helpful **Step**-classes containing different injectable components were added:
