@@ -1,10 +1,12 @@
 ##v. 1.1.6##
+###New features###
+- New settings customizator **AppSettingsAttribute** was added. It fills **public non-static properties** of settings object of your test class with values from `AppSettings` section. Your **appsetting** should be named according following pattern to be recognized and set by framework: `<add key="{YourSettingsClassName}.{PropertyToBeSetName}" value="{YourValue}"/>`. Keys are **case sensitive** to their property-based parties.
+
 ###Changes to existing features###
 - **IStep** interface was extended by **IStepExecutor Executor** property. It will be actively used by framework itself but you can also use it for retrieving of an instance of test class or step class which have invoked current step.
 - **SettingsAttribute** customizator renamed to **JsoNSettingsAttribute**.
 - **ISettings.PostDeserializeAction** was renamed to **ISettings.PostInitializationAction**
 - **ICustomizer<TType>** interface was extended by **void PostExecute()** method. This method is initially implemented in **CustomizationAttribute** class as empty virtual method. It means that you are not obliged to override it if there is no need in it. It may be used to do additional work after main Customize method. It is being invoked by processing pipeline right after last one. Useful for Customizers which allows inheritance to implement some obligatory logic in it which would be lost if contained in overriden Customize method.
-- New settings customizator **AppSettingsAttribute** was added. It fills **public non-static properties** of settings object of your test class with values from `AppSettings` section. Your **appsetting** should be named according following pattern to be recognized and set by framework: `<add key="{YourSettingsClassName}.{PropertyToBeSetName}" value="{YourValue}"/>`. Keys are **case sensitive** to their property-based parties.
 
 ##v. 1.1.5##
 ###New features###
