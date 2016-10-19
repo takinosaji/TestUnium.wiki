@@ -1,4 +1,4 @@
-##v. 1.1.6##
+##v. 1.1.7##
 ###New features###
 - New settings customizator **AppSettingsAttribute** was added. It fills **public non-static properties** of settings object of your test class with values from `AppSettings` section. Your **appsetting** should be named according following pattern to be recognized and set by framework: `<add key="{YourSettingsClassName}.{PropertyToBeSetName}" value="{YourValue}"/>`. Keys are **case sensitive** to their property-based parties.
 
