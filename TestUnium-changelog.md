@@ -1,4 +1,4 @@
-##v. 1.1.7##
+##v. 1.1.8##
 ###New features###
 - New settings customizator **AppSettingsAttribute** was added. It fills **public non-static properties** of settings object of your test class with values from `AppSettings` section of default _.NET_ configuration file. Your **appsetting** should be named according following pattern to be recognized and set by framework: `<add key="{YourSettingsClassName}.{PropertyToBeSetName}" value="{YourValue}"/>`. Keys are **case sensitive** to their property-based parties. Also keep in mind that if you want to set value of non-string property from settings file type of that property must have `{SomeType} Parse(String value)` method for conversion.
 
