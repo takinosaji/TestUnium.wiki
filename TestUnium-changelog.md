@@ -1,6 +1,9 @@
 ##v. 1.1.6##
 ###Changes to existing features###
 - **IStep** interface was extended by **IStepExecutor Executor** property. It will be actively used by framework itself but you can also use it for retrieving of an instance of test class or step class which have invoked current step.
+- **SettingsAttribute** customizator renamed to **JsoNSettingsAttribute**.
+- **ISettings.PostDeserializeAction** was renamed to **ISettings.PostInitializationAction**
+- **ICustomizer<TType>** interface was extended by **void PostExecute()** method. This method is initially implemented in **CustomizationAttribute** class as empty virtual method. It means that you are not obliged to override it if there is no need in it. It may be used to do additional work after main Customize method. It is being invoked by processing pipeline right after last one. Useful for Customizers which allows inheritance to implement some obligatory logic in it which would be lost if contained in overriden Customize method.
 
 ##v. 1.1.5##
 ###New features###
@@ -22,8 +25,7 @@
 - Possibility to intercept and consume exceptions raised inside of steps (their Execute methods) has been added. **IStep** interface was extended with _ExceptionHandlingMode_ property of **StepExceptionHandlingMode** type. Initially all exceptions will be re-thrown and _ExceptionHandlingMode_ property is set to **Rethrow**. You can change this property during invocation of **Do** method by passing _exceptionHandlingMode_ parameter or you can set this property manually in step customization delegate passed into **Do** method or in any place You want. inside step _Execute_ method.
 
 ###Changes to existing features###
-- Signatures of **Do** methods were extended. Now they receive additional unnecessary parameter _exceptionHandlingMode_.
-- Usage of Selenium _WebDriver.**Close**_ method inside framework was replaced by _WebDriver.**Quit**_ method since the last one properly disposes WebDriver.
+- Signatures of **Do** methods were extended. Now they receive additional optional parameter _exceptionHandlingMode_.
 
 ##v. 1.1.1##
 ###Changes to existing features###
