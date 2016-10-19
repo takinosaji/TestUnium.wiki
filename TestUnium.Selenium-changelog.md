@@ -21,7 +21,7 @@
 
 ###Changes to existing features###
 - License changed from **GNU GPL V3** to **Apache 2.0**
-- Usage of Selenium _WebDriver.Close_ method inside framework was replaced by _WebDriver.Quit_ method since the last one properly disposes WebDriver.
+- Usage of Selenium _WebDriver.**Close**_ method inside framework was replaced by _WebDriver.**Quit**_ method since the last one properly disposes WebDriver.
 
 ##v. 1.0.1##
 ###New features###
