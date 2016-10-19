@@ -1,4 +1,4 @@
-##v. 1.0.5##
+##v. 1.0.6##
 ###New features###
 - **MakeScreenshot** method is now available inside **WebDriverStep** classes.
 - New prebuild **StepModule** **TestUnium.Selenium.Stepping.Modules.MakeScreenshotOnFailure** added. This module will do screenshots upon failer in a step. Works regardless whether it is real step or **FakeStep** and with any ExceptionHandlingMode of a step.
