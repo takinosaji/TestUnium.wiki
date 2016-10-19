@@ -4,7 +4,7 @@
   - [[Introduction|Home]]
   - [[Environment requirements|Environment requirements]]
   - [[Distribution and installation|Distribution and installation]]
-  - **Release notes**
+  - **[[Release notes|Release notes]]**
     - [[TestUnium| TestUnium changelog]]
     - [[TestUnium.Selenium | TestUnium.Selenium changelog]]
 * **Operation manual**
