@@ -1,3 +1,10 @@
+##v. 1.1.10##
+###New features###
+- **TestUnium.Annotating.NameAttribute** was added. It can be used for giving string based name to framework parts such as **Steps**.
+
+###Changes to existing features###
+- **IStep** interface was extended by **String Name** property. If Step was decorated with **NameAttribute** this property will return value passed into customizator otherwise - name of a class. Mostly used by framework itself but can be useful for potentially for user.
+
 ##v. 1.1.9##
 ###Changes to existing features###
 - Signatures of **Do** methods were changed. Parameter _**callingMethodName**_ with default value was added. This parameter should never be used by calling code and is required for internal framework needs.
