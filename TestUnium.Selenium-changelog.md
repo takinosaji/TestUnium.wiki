@@ -1,3 +1,6 @@
+##v. 1.0.7##
+- StepModule **TestUnium.Selenium.Stepping.Modules.MakeScreenshotOnFailure** has become reusable. Besides screenshot saving pattern was changed. Now screenshots from particular test method are saved in separate sub folder in a folder named after test class instead of saving screenshots in folders named after steps where errors have been occurring.
+
 ##v. 1.0.6##
 ###New features###
 - **MakeScreenshot** method is now available inside **WebDriverStep** classes.
