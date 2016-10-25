@@ -1,5 +1,6 @@
 ##v. 1.0.7##
 ###Changes to existing features###
+- Target version of _.NET_ framework was changed to v. 4.5
 - StepModule **TestUnium.Selenium.Stepping.Modules.MakeScreenshotOnFailure** has become reusable. Besides screenshot saving pattern was changed. Now screenshots from particular test method are saved in separate sub folder in a folder named after test class instead of saving screenshots in folders named after steps where errors have been occurring. Screenshot filename now consists of name a step and date and time of error.
 
 ###Removed features###
