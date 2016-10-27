@@ -9,4 +9,4 @@
 ## What is Customization
 
 [**Customization**](https://github.com/takinosaji/TestUnium/tree/master/src/TestUnium/Customization) - is one of the core concepts of our framework.
-It is an abstraction, that gives you ability to customize settings, WebDriver and steps execution in your tests which special provided attributes.
+It is an abstraction, that gives you ability to customize settings, WebDriver and steps execution in your tests with special provided attributes.
