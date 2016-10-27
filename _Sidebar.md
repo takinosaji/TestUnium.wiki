@@ -22,7 +22,7 @@
       - [[ExcludedStepsAttribute|ExcludedStepsAttribute]]
       - [[TargetStepsAttribute|TargetStepsAttribute]]
       - [[StepConditionsAttribute|StepConditionsAttribute]]
-      - [[RealStepOnlyAttribute|RealStepOnlyAttribute]]
+      - [[RealStepsOnlyAttribute|RealStepsOnlyAttribute]]
   - [[Sessions|Sessions]]
 * **Advanced usage**
   - [[Extending framework|Extending framework]]
