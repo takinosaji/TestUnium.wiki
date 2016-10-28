@@ -1,4 +1,4 @@
-##v. 1.1.9##
+##v. 1.1.10##
 ###New features###
 - **TestUnium.Annotating.NameAttribute** was added. It can be used for giving string based name to framework parts such as **Steps**.
 - Opportunity to restrict appliance of StepModules to Steps with new customizators for was added:
