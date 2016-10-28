@@ -19,11 +19,11 @@
     - [[NameAttribute|NameAttribute]]
   - **[[Steps|Steps]]**
     - **[[Steps Modules|Steps Modules]]**
-      - [[ExcludedStepsAttribute|ExcludedStepsAttribute]]
-      - [[TargetStepsAttribute|TargetStepsAttribute]]
+      - [[ExcludedStepAttribute|ExcludedStepAttribute]]
+      - [[TargetStepAttribute|TargetStepAttribute]]
       - [[StepConditionsAttribute|StepConditionsAttribute]]
-      - [[RealStepsOnlyAttribute|RealStepsOnlyAttribute]]
-      - [[FakeStepsOnlyAttribute|FakeStepsOnlyAttribute]]
+      - [[RealStepOnlyAttribute|RealStepOnlyAttribute]]
+      - [[FakeStepOnlyAttribute|FakeStepOnlyAttribute]]
   - [[Sessions|Sessions]]
 * **Advanced usage**
   - [[Extending framework|Extending framework]]
