@@ -1,7 +1,12 @@
 ##v. 1.1.9##
 ###New features###
 - **TestUnium.Annotating.NameAttribute** was added. It can be used for giving string based name to framework parts such as **Steps**.
-
+- Opportunity to restrict appliance of StepModules to Steps with new customizators for was added:
+  - TestUnium.Stepping.Modules.Conditions.ExcludedStepAttribute
+  - TestUnium.Stepping.Modules.Conditions.TargetStepAttribute
+  - TestUnium.Stepping.Modules.Conditions.StepConditionsAttribute
+  - TestUnium.Stepping.Modules.Conditions.RealStepOnlyAttribute
+  - TestUnium.Stepping.Modules.Conditions.FakeStepOnlyAttribute
 ###Changes to existing features###
 - Target version of _.NET_ framework was changed to v. 4.5.
 - **IStep** interface was extended by **String Name** property. If Step was decorated with **NameAttribute** this property will return value passed into customizator otherwise - name of a class. Mostly used by framework itself but can be useful for potentially for user.
