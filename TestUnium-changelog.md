@@ -7,6 +7,7 @@
   - TestUnium.Stepping.Modules.Conditions.StepConditionsAttribute
   - TestUnium.Stepping.Modules.Conditions.RealStepOnlyAttribute
   - TestUnium.Stepping.Modules.Conditions.FakeStepOnlyAttribute
+
 ###Changes to existing features###
 - Target version of _.NET_ framework was changed to v. 4.5.
 - **IStep** interface was extended by **String Name** property. If Step was decorated with **NameAttribute** this property will return value passed into customizator otherwise - name of a class. Mostly used by framework itself but can be useful for potentially for user.
