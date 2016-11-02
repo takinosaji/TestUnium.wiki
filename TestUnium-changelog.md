@@ -2,8 +2,8 @@
 ###New features###
 - **TestUnium.Annotating.NameAttribute** was added. It can be used for giving string based name to framework parts such as **Steps**.
 - Opportunity to restrict appliance of StepModules to Steps with new customizators for was added:
-  - TestUnium.Stepping.Modules.Conditions.ExcludedStepAttribute
-  - TestUnium.Stepping.Modules.Conditions.TargetStepAttribute
+  - TestUnium.Stepping.Modules.Conditions.ExcludedStepAttribute - allows you to define Steps upon which step module will not be invoked. Multiple customizators allowed. Inherited. Accepts more than one step.
+  - TestUnium.Stepping.Modules.Conditions.TargetStepAttribute - allows you to define Steps upon which step module will be invoked and ignored for others. Multiple customizators allowed. Inherited. Accepts more than one step.
   - TestUnium.Stepping.Modules.Conditions.StepConditionsAttribute
   - TestUnium.Stepping.Modules.Conditions.RealStepOnlyAttribute
   - TestUnium.Stepping.Modules.Conditions.FakeStepOnlyAttribute
