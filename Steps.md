@@ -29,7 +29,7 @@ accordingly. These methods are core places to put logic of a step. When you desi
  Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface.
 
 ### IStep  ###
-IStep interface contains next properties and methods:
+[IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface contains next properties and methods:
  - `IStepExecutor Executor` - stores a reference to an instance of the class or step, from which current step was called.
  - `String CallingMethodName` - is the service property which is used in framework, it shouldn't be used directly.
  - `String Name` - this property contains the name of the step, which can be set with *Name* attribute.
