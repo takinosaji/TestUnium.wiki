@@ -4,7 +4,7 @@
 
   1. [What is Step] (https://github.com/takinosaji/TestUnium/wiki/Steps#what-is-step)
   2. [Anatomy of Step] (https://github.com/takinosaji/TestUnium/wiki/Steps#anatomy-of-step)
-  3. [Instantiation of Steps] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#instantiation-of-step)
+  3. [Instantiation of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#instantiation-of-steps)
 
 ## What is Step
 
