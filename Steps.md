@@ -4,7 +4,7 @@
 
   1. [What is Step] (https://github.com/takinosaji/TestUnium/wiki/Steps#what-is-step)
   2. [Anatomy of Step] (https://github.com/takinosaji/TestUnium/wiki/Steps#anatomy-of-step)
-  3. [Instantiation of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#instantiation-of-steps)
+  3. [Invocation of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#invocation-of-steps)
 
 ## What is Step
 
@@ -21,10 +21,12 @@ and
 ```cs  
     void Execute();
 ``` 
-accordingly.
-
-
- Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface.
+accordingly. These methods are core places to put logic of a step. When you design Step which must return some result use generic version of interface.
+ Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface, which contans next properties:
+ - *IStepExecutor Executor* - stores a reference to an instance of the class or step, from which current step called.
+ - *String CallingMethodName* - is the service parameter, it shouldn't be used directly.
+ - *String Name* - store the name of the step, which can be set with *Name* attribute.
+ - *Boolean IsFakeStep* - is the property, which dert
 
 
 
@@ -126,7 +128,12 @@ public class CreateUser: WebDriverStep<int>
     }
 ```
 
-## Instantiation of Steps 
+## Invocation of Steps 
+In fact steps are special implementations of Strategy design pattern which are invoked by numerous overloads of `Do` method of your test class or pre-built step types in framework.
+
+
+
+
 
 To create an instance of the Step in your *Test method* you should pass your step class in the method *Do<>()*.
 See example:
