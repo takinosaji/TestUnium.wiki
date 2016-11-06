@@ -139,6 +139,9 @@ See example of the Step:
         }
     }
 ```
+As you can see there are a lot of properties to be defined in the step. In order to simplify creation of the step there are several base classes, which determine all needed properties and methods, including pre-execute method.
+
+
 In the example above we derived also from abstract class [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with *WebDriver* instance, additional methods: *MakeScreenshot*, *GetCallingMethodName*, *GetTestClassType* and *Settings*.  
 
 
