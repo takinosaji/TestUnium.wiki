@@ -13,7 +13,15 @@ It is an abstraction, which is represented by a class, which plays role for the 
 
 ## Anatomy of Step
 **Step** - is a class, which implements [IExecutableStep<TReturnType>](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which return some value or [IExecutableStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which don't return any value.
-These interfaces define ```cs  TReturnType Execute();``` and ```cs  void Execute();``` accordingly.
+These interfaces define 
+```cs  
+    TReturnType Execute();
+``` 
+and 
+```cs  
+    void Execute();
+``` 
+accordingly.
 
 
  Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface.
