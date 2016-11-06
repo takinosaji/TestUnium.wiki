@@ -12,6 +12,24 @@
 It is an abstraction, which is represented by a class, which plays role for the set of actions, wich can be separeted as logically completed one action or step (Login, Logout, SendEmail, CreateUser etc.).
 
 ## Anatomy of Step
+**Step** - is a class, which implements [IExecutableStep<T>](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which return some value or [IExecutableStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which don't return any value.
+See example:
+```cs
+public abstract class WebDriverStep<T> : WebDriverDrivenStepCore, IExecutableStep<T>
+    {
+        public abstract T Execute();
+    }
+
+    public abstract class WebDriverStep : WebDriverDrivenStepCore, IExecutableStep
+    {
+        public abstract void Execute();
+    }
+```
+In the example above we derived also from abstract class [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with *WebDriver* instance and additional methods: *MakeScreenshot*, *GetCallingMethodName*, *GetTestClassType*.  
+
+
+
+
 To simplify the work with steps it is convenient to create an abstract base Step class(derived from [**WebDriverStep**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Instantiation/Stepping/Steps/WebDriverStep.cs) class), in which initialize custom [Settings](https://github.com/takinosaji/TestUnium/wiki/Settings), that will be used in the Steps.
 See example:
 ```cs
