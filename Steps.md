@@ -62,6 +62,10 @@ public class StepExample : IExecutableStep<String>
 As you can see there are a lot of properties which must be implemented in your class. In order to simplify creation of the steps we created `ExecutableStepCore` class, which implement all required properties and virtual pre-execute method as empty method since it is not always used. So you can inherit your class from this base class and implement one of `IExecutableStep` interfaces and implement only `Execute` method with you logic. Looks better? Yep, but not enough. We created `ExecutableStep` and `ExecutableStep<TResult>` classes.
 So, you step will look like:
 ```cs
+public class StepExample : ExecutableStep<String>
+{
+    public void PreExecute() { /// your code. }
+}
 ```
 
 In the example above we derived also from abstract class [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with *WebDriver* instance, additional methods: *MakeScreenshot*, *GetCallingMethodName*, *GetTestClassType* and *Settings*.  
