@@ -43,15 +43,7 @@ accordingly. These methods are core places to put logic of a step. When you desi
 All of the above properties can be changed in the step.
 
 
-
-
-See example:
-
-
-
-
-
-
+See example of the Step:
 ```cs
 public abstract class WebDriverStep<T> : WebDriverDrivenStepCore, IExecutableStep<T>
     {
