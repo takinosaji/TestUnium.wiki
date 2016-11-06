@@ -45,14 +45,98 @@ Seems all properties are defined by interface and are being public, you can acce
 
 See example of the Step:
 ```cs
-public abstract class WebDriverStep<T> : WebDriverDrivenStepCore, IExecutableStep<T>
+ public class MyStep : IExecutableStep<Int32>
     {
-        public abstract T Execute();
-    }
+        public string CallingMethodName
+        {
+            get
+            {
+                throw new NotImplementedException();
+            }
 
-    public abstract class WebDriverStep : WebDriverDrivenStepCore, IExecutableStep
-    {
-        public abstract void Execute();
+            set
+            {
+                throw new NotImplementedException();
+            }
+        }
+
+        public StepExceptionHandlingMode ExceptionHandlingMode
+        {
+            get
+            {
+                throw new NotImplementedException();
+            }
+
+            set
+            {
+                throw new NotImplementedException();
+            }
+        }
+
+        public IStepExecutor Executor
+        {
+            get
+            {
+                throw new NotImplementedException();
+            }
+
+            set
+            {
+                throw new NotImplementedException();
+            }
+        }
+
+        public bool IsFakeStep
+        {
+            get
+            {
+                throw new NotImplementedException();
+            }
+        }
+
+        public Exception LastException
+        {
+            get
+            {
+                throw new NotImplementedException();
+            }
+
+            set
+            {
+                throw new NotImplementedException();
+            }
+        }
+
+        public string Name
+        {
+            get
+            {
+                throw new NotImplementedException();
+            }
+        }
+
+        public StepState State
+        {
+            get
+            {
+                throw new NotImplementedException();
+            }
+
+            set
+            {
+                throw new NotImplementedException();
+            }
+        }
+
+        public int Execute()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void PreExecute()
+        {
+            throw new NotImplementedException();
+        }
     }
 ```
 In the example above we derived also from abstract class [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with *WebDriver* instance, additional methods: *MakeScreenshot*, *GetCallingMethodName*, *GetTestClassType* and *Settings*.  
