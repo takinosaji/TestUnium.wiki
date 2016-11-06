@@ -29,10 +29,7 @@ accordingly. These methods are core places to put logic of a step. When you desi
 ``` 
 -stores a reference to an instance of the class or step, from which current step was called.
 
-```cs 
-    String CallingMethodName;
-```
-is the service parameter which is used in framework, it shouldn't be used directly.
+`String CallingMethodName` - is the service parameter which is used in framework, it shouldn't be used directly.
 
 ```cs 
     String Name
