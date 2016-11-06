@@ -29,17 +29,15 @@ accordingly. These methods are core places to put logic of a step. When you desi
 ``` 
 -stores a reference to an instance of the class or step, from which current step was called.
 
-`String CallingMethodName` - is the service parameter which is used in framework, it shouldn't be used directly.
+`String CallingMethodName` - is the service property which is used in framework, it shouldn't be used directly.
 
-```cs 
-    String Name
-``` 
-this field contains the name of the step, which can be set with *Name* attribute.
+`String Name` - this property contains the name of the step, which can be set with *Name* attribute.
 
-```cs 
-    Boolean IsFakeStep
-``` 
-is the property, which determine whether step is a real step or *Fake* step (when in *Do()* method you passed step code in lambda-expression). 
+`Boolean IsFakeStep` - is the property, which determine whether step is a real step or *Fake* step (when in *Do()* method you passed step code in lambda-expression). 
+
+'StepState State' - is the property, which contains current step state.
+
+'StepExceptionHandlingMode ExceptionHandlingMode' - this property is responsible for the ability of the step to handle he exceptions. By default it has value *rethrow* - doesn't absorb expressions.
 
 
 
