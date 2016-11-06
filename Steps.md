@@ -47,86 +47,13 @@ See example of the Step:
 ```cs
  public class MyStep : IExecutableStep<Int32>
     {
-        public string CallingMethodName
-        {
-            get
-            {
-                throw new NotImplementedException();
-            }
-
-            set
-            {
-                throw new NotImplementedException();
-            }
-        }
-
-        public StepExceptionHandlingMode ExceptionHandlingMode
-        {
-            get
-            {
-                throw new NotImplementedException();
-            }
-
-            set
-            {
-                throw new NotImplementedException();
-            }
-        }
-
-        public IStepExecutor Executor
-        {
-            get
-            {
-                throw new NotImplementedException();
-            }
-
-            set
-            {
-                throw new NotImplementedException();
-            }
-        }
-
-        public bool IsFakeStep
-        {
-            get
-            {
-                throw new NotImplementedException();
-            }
-        }
-
-        public Exception LastException
-        {
-            get
-            {
-                throw new NotImplementedException();
-            }
-
-            set
-            {
-                throw new NotImplementedException();
-            }
-        }
-
-        public string Name
-        {
-            get
-            {
-                throw new NotImplementedException();
-            }
-        }
-
-        public StepState State
-        {
-            get
-            {
-                throw new NotImplementedException();
-            }
-
-            set
-            {
-                throw new NotImplementedException();
-            }
-        }
+        public string CallingMethodName{get;set;}
+        public StepExceptionHandlingMode ExceptionHandlingMode{get;set;}
+        public IStepExecutor Executor{get;set;}
+        public bool IsFakeStep{get;}
+        public Exception LastException{get;set;}
+        public string Name{get;}
+        public StepState State{get;set;}
 
         public int Execute()
         {
@@ -139,7 +66,7 @@ See example of the Step:
         }
     }
 ```
-As you can see there are a lot of properties to be defined in the step. In order to simplify creation of the step there are several base classes, which determine all needed properties and methods, including pre-execute method.
+As you can see there are a lot of properties to be defined in the step. In order to simplify creation of the step we created several base classes, which determine all needed properties and methods, including pre-execute method.
 
 
 In the example above we derived also from abstract class [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with *WebDriver* instance, additional methods: *MakeScreenshot*, *GetCallingMethodName*, *GetTestClassType* and *Settings*.  
