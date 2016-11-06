@@ -5,7 +5,7 @@
   1. [Introducton of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#introduction-of-steps)
   2. [Anatomy of Step] (https://github.com/takinosaji/TestUnium/wiki/Steps#anatomy-of-step)
     - [IExecutableStep(s)] (https://github.com/takinosaji/TestUnium/wiki/Steps#iexecutablesteps)
-    - [IStep][
+    - [IStep]()
   3. [Invocation of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#invocation-of-steps)
   4. [Fake Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#fake-steps)
 
@@ -30,18 +30,13 @@ accordingly. These methods are core places to put logic of a step. When you desi
  - `IStepExecutor Executor` - stores a reference to an instance of the class or step, from which current step was called.
  - `String CallingMethodName` - is the service property which is used in framework, it shouldn't be used directly.
  - `String Name` - this property contains the name of the step, which can be set with *Name* attribute.
-
-`Boolean IsFakeStep` - is the property, which determine whether step is a real step or *Fake* step (when in *Do()* method you passed step code in lambda-expression). 
-
-`StepState State` - is the property, which contains current step state.
-
-`StepExceptionHandlingMode ExceptionHandlingMode` - this property is responsible for the ability of the step to handle he exceptions. By default it has value *rethrow* - doesn't absorb expressions.
-
-`Exception LastException` - is the property, which stores en exception, that occurred in the step.
-
-`void PreExecute()` - this is the method, which executed before method *Execute()*, and where you should define all service logic to verify the initial data (for ex., to validate step fields data with *Code Contracts*).
+ - `Boolean IsFakeStep` - is the property, which determine whether step is a real step or *Fake* step (when in *Do()* method you passed step code in lambda-expression). 
+ - `StepState State` - is the property, which contains current step state.
+ - `StepExceptionHandlingMode ExceptionHandlingMode` - this property is responsible for the ability of the step to handle he exceptions. By default it has value *rethrow* - doesn't absorb expressions.
+ - `Exception LastException` - is the property, which stores en exception, that occurred in the step.
+ - `void PreExecute()` - this is the method, which executed before method *Execute()*, and where you should define all service logic to verify the initial data (for ex., to validate step fields data with *Code Contracts*).
  
-All of the above properties can be changed in the step.
+Seems all properties are defined by interface and are being public, you can access them inside the Step. But you should remember that some of them are service properties and shouldn't being changed.
 
 
 See example of the Step:
