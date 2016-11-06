@@ -26,13 +26,16 @@ and
     void Execute();
 ``` 
 accordingly. These methods are core places to put logic of a step. When you design Step which must return some result use generic version of interface.
- Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface, which contans next properties and methods:
+ Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface.
+
+### IStep  ###
+IStep interface contains next properties and methods:
  - `IStepExecutor Executor` - stores a reference to an instance of the class or step, from which current step was called.
  - `String CallingMethodName` - is the service property which is used in framework, it shouldn't be used directly.
  - `String Name` - this property contains the name of the step, which can be set with *Name* attribute.
  - `Boolean IsFakeStep` - is the property, which determine whether step is a real step or *Fake* step (when in *Do()* method you passed step code in lambda-expression). 
  - `StepState State` - is the property, which contains current step state.
- - `StepExceptionHandlingMode ExceptionHandlingMode` - this property is responsible for the ability of the step to handle he exceptions. By default it has value *rethrow* - doesn't absorb expressions.
+ - `StepExceptionHandlingMode ExceptionHandlingMode` - this property is responsible for the ability of the step to handle he exceptions. By default it has value *re-throw* - doesn't absorb expressions.
  - `Exception LastException` - is the property, which stores en exception, that occurred in the step.
  - `void PreExecute()` - this is the method, which executed before method *Execute()*, and where you should define all service logic to verify the initial data (for ex., to validate step fields data with *Code Contracts*).
  
