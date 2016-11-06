@@ -10,8 +10,7 @@
   3. [Invocation of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#invocation-of-steps)
   4. [Fake Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#fake-steps)
 
-## What is Step
-
+## Introduction of Steps
 **Step** - is one of the core concepts of the framework.
 It is an abstraction, which is represented by a class, which plays role for the set of actions, wich can be separeted as logically completed one action or step (Login, Logout, SendEmail, CreateUser etc.).
 
@@ -33,7 +32,7 @@ accordingly. These methods are core places to put logic of a step. When you desi
 [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface contains next properties and methods:
  - `IStepExecutor Executor` - stores a reference to an instance of the class or step, from which current step was called.
  - `String CallingMethodName` - is the service property which is used in framework, it shouldn't be used directly.
- - `String Name` - this property contains the name of the step, which can be set with *Name* attribute.
+ - `String Name` - this property which may contain the literal name of the step. In build-in step classes it is set with customizing your step class with *NameAttribute*.
  - `Boolean IsFakeStep` - is the property, which determine whether step is a real step or *Fake* step (when in *Do()* method you passed step code in lambda-expression). 
  - `StepState State` - is the property, which contains current step state.
  - `StepExceptionHandlingMode ExceptionHandlingMode` - this property is responsible for the ability of the step to handle he exceptions. By default it has value *re-throw* - doesn't absorb expressions.
@@ -42,10 +41,9 @@ accordingly. These methods are core places to put logic of a step. When you desi
  
 Seems all properties are defined by interface and are being public, you can access them inside the Step. But you should remember that some of them are service properties and shouldn't being changed.
 
-
 See example of creation of the Step:
 ```cs
-public class StepExample : IExecutableStep<String>
+public class SayHelloStep : IExecutableStep<String>
 {
     public string CallingMethodName{get;set;}
     public StepExceptionHandlingMode ExceptionHandlingMode{get;set;}
@@ -55,18 +53,27 @@ public class StepExample : IExecutableStep<String>
     public string Name{get;}
     public StepState State{get;set;}
 
-    public int Execute() { return "Hello!" }
+    public String Execute() { return "Hello!" }
     public void PreExecute() { /// your code. }
 }
 ```
-As you can see there are a lot of properties which must be implemented in your class. In order to simplify creation of the steps we created `ExecutableStepCore` class, which implement all required properties and virtual pre-execute method as empty method since it is not always used. So you can inherit your class from this base class and implement one of `IExecutableStep` interfaces and implement only `Execute` method with you logic. Looks better? Yep, but not enough. We created [`ExecutableStep`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) and [`ExecutableStep<TResult>`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) classes.
-So, you step will look like:
+As you can see there are a lot of properties which must be implemented in your class. In order to simplify creation of the steps we created `ExecutableStepCore` class, which implement all required properties and virtual pre-execute method as empty method since it is not always used. So you can inherit your class from this base class and implement one of `IExecutableStep` interfaces and implement only `Execute` method with you logic. Looks better? Yep, but not enough. We have created [`ExecutableStep`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) and [`ExecutableStep<TResult>`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) classes.
+So, you step initially may look like:
 ```cs
-public class StepExample : ExecutableStep<String>
+public class SayHelloStep : ExecutableStep<String>
 {
-    public void PreExecute() { /// your code. }
+    public String Execute() { return "Hello!" }
 }
 ```
+
+
+
+
+
+
+
+
+
 
 In the example above we derived also from abstract class [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with *WebDriver* instance, additional methods: *MakeScreenshot*, *GetCallingMethodName*, *GetTestClassType* and *Settings*.  
 
