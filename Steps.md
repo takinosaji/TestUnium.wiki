@@ -25,8 +25,7 @@ and
 accordingly. These methods are core places to put logic of a step. When you design Step which must return some result use generic version of interface.
  Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface, which contans next properties and methods:
 ```cs  
-    IStepExecutor Executor;
-``` 
+    IStepExecutor Executor;``` 
 stores a reference to an instance of the class or step, from which current step was called.
 
 ```cs 
