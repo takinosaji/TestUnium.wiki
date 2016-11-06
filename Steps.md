@@ -6,7 +6,7 @@
   2. [Anatomy of Step] (https://github.com/takinosaji/TestUnium/wiki/Steps#anatomy-of-step)
     - [IExecutableStep(s)] (https://github.com/takinosaji/TestUnium/wiki/Steps#iexecutablesteps)
     - [IStep](https://github.com/takinosaji/TestUnium/wiki/Steps#istep)
-    - [Built-in Steps](https://github.com/takinosaji/TestUnium/wiki/Steps#builtin-steps)
+    - [Built-in Steps](https://github.com/takinosaji/TestUnium/wiki/Steps#built-in-base-steps)
   3. [Invocation of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#invocation-of-steps)
   4. [Fake Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#fake-steps)
 
@@ -58,7 +58,8 @@ public class SayHelloStep : IExecutableStep<String>
 }
 ```
 
-### Build-in base Steps ###
+### Built-in base Steps ###
+#### ExecutableStep ####
 As you can see from example atop there are a lot of properties which must be implemented in your class. In order to simplify creation of the steps we created `ExecutableStepCore` class, which implement all required properties and virtual pre-execute method as empty method since it is not always used. So you can inherit your class from this base class and implement one of `IExecutableStep` interfaces and implement only `Execute` method with you logic. Looks better? Yep, but not enough. We have created [`ExecutableStep`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) and [`ExecutableStep<TResult>`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) classes.
 So, you step initially may look like:
 ```cs
@@ -67,6 +68,10 @@ public class SayHelloStep : ExecutableStep<String>
     public String Execute() { return "Hello!" }
 }
 ```
+
+#### ExecutableStep ####
+#### ExecutableStep ####
+#### ExecutableStep ####
 
 
 
