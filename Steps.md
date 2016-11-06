@@ -74,10 +74,12 @@ public class SayHelloStep : ExecutableStep<String>
 ```
 
 #### KernelDrivenStep ####
+   Since the framework is closely linked with the concept of *Dependency Inversion(DI)* we encourage and provide opportunity to use this concept. We use *Ninject Framework* for DI. Through the DI we create many objects: PageObjects, Steps and others. To use DI we provide an access to *Inversion of Control(IoC)* container with property *IKernel*. If you will inherit this class, than the link to current property of *Ninject Kernel* will be placed in this property, and it will refer to the current executed class.
+
+ 
 #### SettingsDriverStep ####
+
 #### WebDriverStep ####
-
-
 
 
 
