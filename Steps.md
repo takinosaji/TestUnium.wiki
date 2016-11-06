@@ -27,19 +27,22 @@ accordingly. These methods are core places to put logic of a step. When you desi
 ```cs  
     IStepExecutor Executor;
 ``` 
-- stores a reference to an instance of the class or step, from which current step was called.
+stores a reference to an instance of the class or step, from which current step was called.
+
 ```cs 
     String CallingMethodName;
 ```
-- is the service parameter which is used in framework, it shouldn't be used directly.
+is the service parameter which is used in framework, it shouldn't be used directly.
+
 ```cs 
     String Name
 ``` 
-- this field contains the name of the step, which can be set with *Name* attribute.
+this field contains the name of the step, which can be set with *Name* attribute.
+
 ```cs 
     Boolean IsFakeStep
 ``` 
-- is the property, which dert
+is the property, which determine whether step is a real step or *Fake* step (when in *Do()* method you passed step code in lambda-expression). 
 
 
 
