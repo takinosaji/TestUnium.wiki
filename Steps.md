@@ -20,7 +20,7 @@ It is an abstraction, which is represented by a class, which plays role for the 
 
 ## Anatomy of Step ##
 ### IExecutableStep(s) ###
-**Step** - is a class, which implements [IExecutableStep/<TReturnType/>](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which return some value or [IExecutableStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which don't return any value.
+**Step** - is a class, which implements [IExecutableSte\<TReturnType\>](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which return some value or [IExecutableStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which don't return any value.
 These interfaces define 
 ```cs  
     TReturnType Execute();
