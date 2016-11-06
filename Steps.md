@@ -12,8 +12,25 @@
 It is an abstraction, which is represented by a class, which plays role for the set of actions, wich can be separeted as logically completed one action or step (Login, Logout, SendEmail, CreateUser etc.).
 
 ## Anatomy of Step
-**Step** - is a class, which implements [IExecutableStep<T>](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which return some value or [IExecutableStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which don't return any value.
+**Step** - is a class, which implements [IExecutableStep<TReturnType>](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which return some value or [IExecutableStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IExecutableStep.cs) for steps which don't return any value.
+These interfaces define ```cs  TReturnType Execute();``` and ```cs  void Execute();``` accordingly.
+
+
+ Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface.
+
+
+
+
+
+
+
 See example:
+
+
+
+
+
+
 ```cs
 public abstract class WebDriverStep<T> : WebDriverDrivenStepCore, IExecutableStep<T>
     {
@@ -25,7 +42,7 @@ public abstract class WebDriverStep<T> : WebDriverDrivenStepCore, IExecutableSte
         public abstract void Execute();
     }
 ```
-In the example above we derived also from abstract class [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with *WebDriver* instance and additional methods: *MakeScreenshot*, *GetCallingMethodName*, *GetTestClassType*.  
+In the example above we derived also from abstract class [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with *WebDriver* instance, additional methods: *MakeScreenshot*, *GetCallingMethodName*, *GetTestClassType* and *Settings*.  
 
 
 
