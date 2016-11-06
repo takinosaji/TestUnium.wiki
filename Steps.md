@@ -9,7 +9,7 @@
     - [Built-in Steps](https://github.com/takinosaji/TestUnium/wiki/Steps#built-in-base-steps)
       - [ExecutableStep](https://github.com/takinosaji/TestUnium/wiki/Steps#executablestep)
       - [KernelDrivenStep](https://github.com/takinosaji/TestUnium/wiki/Steps#kerneldrivenstep)
-      - [SettingsDriverStep]()
+      - [SettingsDriverStep](https://github.com/takinosaji/TestUnium/wiki/Steps#settingsdriverstep)
       - [WebDriverStep]()
   3. [Invocation of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#invocation-of-steps)
   4. [Fake Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#fake-steps)
