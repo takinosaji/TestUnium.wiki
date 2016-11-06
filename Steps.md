@@ -4,7 +4,7 @@
 
   1. [Introducton of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#introduction-of-steps)
   2. [Anatomy of Step] (https://github.com/takinosaji/TestUnium/wiki/Steps#anatomy-of-step)
-    - [IExecutableStep(s)] (https://github.com/takinosaji/TestUnium/wiki/Steps#iexecutableStep(s))
+    - [IExecutableStep(s)] (https://github.com/takinosaji/TestUnium/wiki/Steps#iexecutablesteps)
     - [IStep][
   3. [Invocation of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#invocation-of-steps)
   4. [Fake Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#fake-steps)
