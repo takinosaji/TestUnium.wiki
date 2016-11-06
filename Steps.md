@@ -43,31 +43,26 @@ accordingly. These methods are core places to put logic of a step. When you desi
 Seems all properties are defined by interface and are being public, you can access them inside the Step. But you should remember that some of them are service properties and shouldn't being changed.
 
 
-See example of the Step:
+See example of creation of the Step:
 ```cs
- public class MyStep : IExecutableStep<Int32>
-    {
-        public string CallingMethodName{get;set;}
-        public StepExceptionHandlingMode ExceptionHandlingMode{get;set;}
-        public IStepExecutor Executor{get;set;}
-        public bool IsFakeStep{get;}
-        public Exception LastException{get;set;}
-        public string Name{get;}
-        public StepState State{get;set;}
+public class StepExample : IExecutableStep<String>
+{
+    public string CallingMethodName{get;set;}
+    public StepExceptionHandlingMode ExceptionHandlingMode{get;set;}
+    public IStepExecutor Executor{get;set;}
+    public bool IsFakeStep{get;}
+    public Exception LastException{get;set;}
+    public string Name{get;}
+    public StepState State{get;set;}
 
-        public int Execute()
-        {
-            throw new NotImplementedException();
-        }
-
-        public void PreExecute()
-        {
-            throw new NotImplementedException();
-        }
-    }
+    public int Execute() { return "Hello!" }
+    public void PreExecute() { /// your code. }
+}
 ```
-As you can see there are a lot of properties to be defined in the step. In order to simplify creation of the step we created several base classes, which determine all needed properties and methods, including pre-execute method.
-
+As you can see there are a lot of properties which must be implemented in your class. In order to simplify creation of the steps we created `ExecutableStepCore` class, which implement all required properties and virtual pre-execute method as empty method since it is not always used. So you can inherit your class from this base class and implement one of `IExecutableStep` interfaces and implement only `Execute` method with you logic. Looks better? Yep, but not enough. We created `ExecutableStep` and `ExecutableStep<TResult>` classes.
+So, you step will look like:
+```cs
+```
 
 In the example above we derived also from abstract class [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with *WebDriver* instance, additional methods: *MakeScreenshot*, *GetCallingMethodName*, *GetTestClassType* and *Settings*.  
 
