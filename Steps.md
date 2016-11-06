@@ -24,11 +24,9 @@ and
 ``` 
 accordingly. These methods are core places to put logic of a step. When you design Step which must return some result use generic version of interface.
  Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface, which contans next properties and methods:
-`IStepExecutor Executor` - stores a reference to an instance of the class or step, from which current step was called.
-
-`String CallingMethodName` - is the service property which is used in framework, it shouldn't be used directly.
-
-`String Name` - this property contains the name of the step, which can be set with *Name* attribute.
+ - `IStepExecutor Executor` - stores a reference to an instance of the class or step, from which current step was called.
+ - `String CallingMethodName` - is the service property which is used in framework, it shouldn't be used directly.
+ - `String Name` - this property contains the name of the step, which can be set with *Name* attribute.
 
 `Boolean IsFakeStep` - is the property, which determine whether step is a real step or *Fake* step (when in *Do()* method you passed step code in lambda-expression). 
 
