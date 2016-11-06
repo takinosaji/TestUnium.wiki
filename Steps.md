@@ -6,7 +6,7 @@
   2. [Anatomy of Step] (https://github.com/takinosaji/TestUnium/wiki/Steps#anatomy-of-step)
     - [IExecutableStep(s)] (https://github.com/takinosaji/TestUnium/wiki/Steps#iexecutablesteps)
     - [IStep](https://github.com/takinosaji/TestUnium/wiki/Steps#istep)
-    - [Pre-built Steps](https://github.com/takinosaji/TestUnium/wiki/Steps#prebuilt-steps)
+    - [Built-in Steps](https://github.com/takinosaji/TestUnium/wiki/Steps#builtin-steps)
   3. [Invocation of Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#invocation-of-steps)
   4. [Fake Steps] (https://github.com/takinosaji/TestUnium/wiki/Steps#fake-steps)
 
@@ -29,7 +29,7 @@ accordingly. These methods are core places to put logic of a step. When you desi
  Both of this interfaces are inherited from [IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface.
 
 ### IStep  ###
-[IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) interface contains next properties and methods:
+[IStep](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/IStep.cs) - interface which defines following properties and methods:
  - `IStepExecutor Executor` - stores a reference to an instance of the class or step, from which current step was called.
  - `String CallingMethodName` - is the service property which is used in framework, it shouldn't be used directly.
  - `String Name` - this property which may contain the literal name of the step. In build-in step classes it is set with customizing your step class with *NameAttribute*.
@@ -57,7 +57,9 @@ public class SayHelloStep : IExecutableStep<String>
     public void PreExecute() { /// your code. }
 }
 ```
-As you can see there are a lot of properties which must be implemented in your class. In order to simplify creation of the steps we created `ExecutableStepCore` class, which implement all required properties and virtual pre-execute method as empty method since it is not always used. So you can inherit your class from this base class and implement one of `IExecutableStep` interfaces and implement only `Execute` method with you logic. Looks better? Yep, but not enough. We have created [`ExecutableStep`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) and [`ExecutableStep<TResult>`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) classes.
+
+### Build-in base Steps ###
+As you can see from example atop there are a lot of properties which must be implemented in your class. In order to simplify creation of the steps we created `ExecutableStepCore` class, which implement all required properties and virtual pre-execute method as empty method since it is not always used. So you can inherit your class from this base class and implement one of `IExecutableStep` interfaces and implement only `Execute` method with you logic. Looks better? Yep, but not enough. We have created [`ExecutableStep`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) and [`ExecutableStep<TResult>`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Stepping/Steps/Core/ExecutableStep.cs) classes.
 So, you step initially may look like:
 ```cs
 public class SayHelloStep : ExecutableStep<String>
