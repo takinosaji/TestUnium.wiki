@@ -84,7 +84,7 @@ public class SayHelloStep : ExecutableStep<String>
 [WebDriverStep](https://github.com/takinosaji/TestUnium/blob/b5af3365501d8bb9f8075e6986871a448cae987d/src/TestUnium.Selenium/Stepping/WebDriverStep.cs) is inherited from [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with property `IWebDriver Driver` and additional methods: *MakeScreenshot()*, *GetCallingMethodName()*, and *GetTestClassType()*.  
 
 
-To simplify the work with steps it is convenient to create an abstract base Step class(derived from [**WebDriverStep**](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Instantiation/Stepping/Steps/WebDriverStep.cs) class), in which initialize custom [Settings](https://github.com/takinosaji/TestUnium/wiki/Settings), that will be used in the Steps.
+To simplify the work with steps it is convenient to create an abstract base Step class(derived from [**WebDriverStep**](https://github.com/takinosaji/TestUnium/blob/b5af3365501d8bb9f8075e6986871a448cae987d/src/TestUnium.Selenium/Stepping/WebDriverStep.cs) class), in which initialize custom [Settings](https://github.com/takinosaji/TestUnium/wiki/Settings), that will be used in the Steps.
 See example:
 ```cs
 public abstract class BaseStep : WebDriverStep
