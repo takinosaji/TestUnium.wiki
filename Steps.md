@@ -78,6 +78,7 @@ public class SayHelloStep : ExecutableStep<String>
 
  
 #### SettingsDriverStep ####
+[SettingsDriverStep](https://github.com/takinosaji/TestUnium/blob/b5af3365501d8bb9f8075e6986871a448cae987d/src/TestUnium/Stepping/Steps/Settings/SettingsDrivenStep.cs) inherited from [KernelDrivenStep](https://github.com/takinosaji/TestUnium/blob/b5af3365501d8bb9f8075e6986871a448cae987d/src/TestUnium/Stepping/Steps/Kernel/KernelDrivenStep.cs) and it extends your class with a property `ISettings Settings`, which refers to current instance of your Settings class.
 
 #### WebDriverStep ####
 
