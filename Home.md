@@ -18,7 +18,7 @@ TestUnit is modular framework. So far it consists from following modules:
  - **TestUnium.Selenium** - framework module integrated with [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) for developing UI tests. 
 
 ### TestUnium is not a test runner...yet:)
-
+As it started as add-on with several useful classes that completes test runner frameworks
 In fact TestUnium is a bridge between test runner frameworks and other tools which are required for developing of various type of tests. It is not a test runner yet with all following consequences:
  - TestUnium cannot run your tests, you still need choose existing one and follow it's rules.
  - TestUnium doesn't affect test flow and as useful symbiotic works atop of ones.
