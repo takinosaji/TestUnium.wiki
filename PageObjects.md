@@ -9,12 +9,12 @@
      * [Lazy loading](https://github.com/takinosaji/TestUnium/wiki/LazyAttribute)
   3. [Instantiation of PageObjects] (https://github.com/takinosaji/TestUnium/wiki/PageObjects#instantiation-of-pageobjects)
 
-## What is PageObject
+### What is PageObject
 
 [**PageObject**](https://github.com/takinosaji/TestUnium/blob/master/src/TestUnium.Selenium/WebDriving/Paging/PageObject.cs) - is one of the core concepts of **TestUnium.Selenium** module of our framework.
 It is an abstraction, which is represented by a class, which plays role for the container of the HTML elements for certain webpage or it's part. Becides it main contain additional logic to manipulate with this elements.
 
-## Anatomy of PageObject
+### Anatomy of PageObject
 In order to create PageObject you need to define a new class (don't forget to give semantically correct and understandable names for your classes :) ), which must be derived from [**PageObject**](https://github.com/takinosaji/TestUnium/blob/master/src/TestUnium.Selenium/WebDriving/Paging/PageObject.cs) class. This class gives you an access to:
   * [*Settings*]() of your test Context
   * Current *IWebDriver* instance of your test context
@@ -69,7 +69,7 @@ Usually we are checking presence of Markers and load web elements at the same mo
 ### Names
   * [Name] (https://github.com/takinosaji/TestUnium/wiki/NameAttribute) Attribute- sets an unique name of our PageObject, that will be used by the framework. If you don't use this attribute in our PageObject class, than default name will be the same, as the name of the PageObject class.
 
-## Instantiation of PageObjects
+### Instantiation of PageObjects
 
 The page itself is created by using several extension methods of our Framework, defined in [SeleniumExtensions.cs] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Extensions/SeleniumExtensions.cs): 
 ```cs
