@@ -12,9 +12,9 @@ Welcome to the TestUnium wiki!
 The matter is that, and you will agree with me, that in each mostly UI test solution automation QA is forced to write his own extensions, for instance extension methods for Selenium IWebDriver and IWebElements, and code infrastructure based on rules of certain test runner to avoid code duplication, ensure good encapsulation. At one moment we also were starting solving these problems and it's a place where an **idea of TestUnium came from - to supply automation QA engineers with efficient tools for which lacking in existing test runner frameworks and Selenium WebDriver**. 
 Eventually it has grown to standalone .NET-based framework which may be used not only in UI testing.
 
-TestUnium is a toolset, which is built using Design Patterns, [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection), with elements of [Aspect Oriented Programming](https://en.wikipedia.org/wiki/Aspect-oriented_programming), which helps to keep your code clean, maintainable structured, helps to be compliant with SOLID principles. It is extremely important for big and complicated test projects with tons of functionality to be tested in different mods and conditions.
+TestUnium is a toolset, which is built using Design Patterns, [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection), with elements of [Aspect Oriented Programming](https://en.wikipedia.org/wiki/Aspect-oriented_programming), which helps to keep your code clean, maintainable structured, helps to be compliant with [SOLID principles](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)). It is extremely important for big and complicated test projects with tons of functionality to be tested in different mods and conditions.
 TestUnit is modular framework. So far it consists from following modules:
- - **TestUnium** - core module which contains an "engine" of the framework: basic abstractions and implementations used in other modules.
+ - **TestUnium** - core module which contains an "engine" of the framework: basic abstractions and implementations used in other modules and ready to use by other developers.
  - **TestUnium.Selenium** - framework module integrated with [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) for developing UI tests. 
 
 ### TestUnium is not a test runner...yet:)
