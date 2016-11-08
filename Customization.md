@@ -1,7 +1,6 @@
 *An introduction to Customization.*
 
 ## Table of content
-
   1. [WebDriver] (https://github.com/takinosaji/TestUnium/wiki/Customization-of-Selenium-WebDriver)
   2. [Settings] (https://github.com/takinosaji/TestUnium/wiki/Settings)  
   3. [Sessions] (https://github.com/takinosaji/TestUnium/wiki/Sessions)
