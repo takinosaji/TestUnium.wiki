@@ -3,8 +3,14 @@
 **[NameAttribute](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Annotating/NameAttribute.cs)** - is designed for decorating **[Steps](https://github.com/takinosaji/TestUnium/wiki/Steps)**, **[PageObjects](https://github.com/takinosaji/TestUnium/wiki/PageObjects)** and enriching it representation state. 
 
 ```cs
-    [Name("Custom name 1234#!"]   
+    [Name("Custom PageObject name 1234#!"]   
     public class SomePage: PageObject
+    {
+       //Content
+    }
+
+    [Name("Custom Step name 1234#!"]   
+    public class SomePage: ExecutableStep
     {
        //Content
     }
