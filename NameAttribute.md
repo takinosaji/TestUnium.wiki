@@ -18,6 +18,6 @@
 
 Specifying this attribute you sets an unique name for a certain page object type. This name will be used inside the framework. For instance when markers defined for a particular PageObject won't be found the framework will throw explanatory exception with pointing to the name of PageObject where error was occurred. 
 
-By default, if you don't use this attribute on your PageObject class, actual page object class name will be used.
+By default, if you don't use this attribute on your Step or PageObject class, actual class name will be used.
 
 Please, keep in mind that name of your page object isn't stored in a class. When framework needs to retrieve the name it performs attribute discovering operations at runtime.
