@@ -1,6 +1,6 @@
 *Introduction to NameAttribute for PageObjects.*
 
-**[NameAttribute](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Paging/NameAttribute.cs)** - is designed for decorating **[PageObjects](https://github.com/takinosaji/TestUnium/wiki/PageObjects)** and enriching it representation state. 
+**[NameAttribute](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium/Annotating/NameAttribute.cs)** - is designed for decorating **[Steps]([PageObjects](https://github.com/takinosaji/TestUnium/wiki/Steps)**, **[PageObjects](https://github.com/takinosaji/TestUnium/wiki/PageObjects)** and enriching it representation state. 
 
 ```cs
     [Name("Custom name 1234#!"]   
