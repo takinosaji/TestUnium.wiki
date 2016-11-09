@@ -28,9 +28,10 @@ TestUnit is modular framework. So far it consists from following modules:
 
 ### TestUnium is not a test runner...yet:)
 As it started as add-on with several useful classes that completes test runner frameworks it couldn't run tests from birth and we haven't teach it to do it since lots of already developed tools are available for use like [XUnit](https://xunit.github.io/), [NUnit](http://www.nunit.org/), etc. Maybe in future when existing ones wont satisfy our ideas and needs anymore we will raise TestUnium to test runner.
-In fact TestUnium is a bridge between test runner frameworks and other tools which are required for developing of various type of tests. It is not a test runner yet with all following consequences:
+Thus keep in mind all following consequences:
  - TestUnium cannot run your tests, you still need choose existing one and follow it's rules.
  - TestUnium doesn't affect test flow and as useful symbiotic works atop of ones.
  - TestUnium offers instruments but doesn't oblige you to use all or any of them. In each particular situation you may choose different functionality for successful resolving of your task.
+In fact TestUnium is a bridge between test runner frameworks and other tools which are required for developing of various type of tests. 
 
 
