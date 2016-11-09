@@ -11,6 +11,7 @@ Welcome to the TestUnium wiki!
 **TestUnium** was originally born from [java library](https://github.com/takinosaji/jUnium) for help in writing UI tests for [my wife :)](https://github.com/redheadTriss). 
 The matter is that, and you will agree with me, that in each mostly UI test solution automation QA is forced to write his own extensions, for instance extension methods for Selenium IWebDriver and IWebElements, and code infrastructure based on rules of certain test runner to avoid code duplication, ensure good encapsulation. At one moment we also were starting solving these problems and it's a place where an **idea of TestUnium came from - to supply automation QA engineers with efficient tools for which lacking in existing test runner frameworks and Selenium WebDriver**. 
 Eventually it has grown to standalone .NET-based framework which may be used not only in UI testing. 
+
 **Goals of TestUnium** may be phrased as following:
   1. To give flexible and understandable convenient-to-use infrastructure for test developers.
   2. Given infrastructure must ensure:
