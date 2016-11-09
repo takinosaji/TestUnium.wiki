@@ -8,7 +8,7 @@ Welcome to the TestUnium wiki!
   3. [I don't want to read stories, I want to start coding]()
 
 ### Hello! I am TestUnium ;)
-**TestUnium** was originally born from [java library](https://github.com/takinosaji/jUnium) for help in writing UI tests for [my wife :)](https://github.com/redheadTriss). 
+**TestUnium** was originally born from [java library](https://github.com/takinosaji/jUnium) to help in writing UI tests for [my wife :)](https://github.com/redheadTriss). 
 The matter is that, and you will agree with me, that in each mostly UI test solution automation QA is forced to write his own extensions, for instance extension methods for Selenium IWebDriver and IWebElements, and code infrastructure based on rules of certain test runner to avoid code duplication, ensure good encapsulation. At one moment we also were starting solving these problems and it's a place where an **idea of TestUnium came from - to supply automation QA engineers with efficient tools for which lacking in existing test runner frameworks and Selenium WebDriver**. 
 Eventually it has grown to standalone .NET-based framework which may be used not only in UI testing. 
 
