@@ -4,9 +4,9 @@
 - Opportunity to restrict appliance of StepModules to Steps with new customizators for was added:
   - **TestUnium.Stepping.Modules.Conditions.ExcludedStepAttribute** - allows you to define Steps upon which step module will not be invoked. Multiple customizators allowed. Inherited. Accepts more than one step.
   - **TestUnium.Stepping.Modules.Conditions.TargetStepAttribute** - allows you to define Steps upon which step module will be invoked and ignored for others. Multiple customizators allowed. Inherited. Accepts more than one step.
-  - **TestUnium.Stepping.Modules.Conditions.StepConditionsAttribute**
-  - **TestUnium.Stepping.Modules.Conditions.RealStepOnlyAttribute**
-  - **TestUnium.Stepping.Modules.Conditions.FakeStepOnlyAttribute**
+  - **TestUnium.Stepping.Modules.Conditions.StepConditionsAttribute** - allows you to define conditions which must be satisfied in step for invocation of particular StepModule.  Multiple customizators allowed. Inherited.
+  - **TestUnium.Stepping.Modules.Conditions.RealStepOnlyAttribute** - restricts appliance of StepModule for real step classes only.
+  - **TestUnium.Stepping.Modules.Conditions.FakeStepOnlyAttribute**- restricts appliance of StepModule for fake step classes only.
 
 ###Changes to existing features###
 - Target version of _.NET_ framework was changed to v. 4.5.
