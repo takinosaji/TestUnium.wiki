@@ -3,22 +3,26 @@
 Welcome to the TestUnium wiki!
 
 ## Table of content
-  1. [What is TestUnium?](https://github.com/takinosaji/TestUnium/wiki#what-is-testunium)
-  2. [TestUnium is not a test runner...yet:)] ()  
-  3. 
+  1. [What is TestUnium? Ideas behind, goals, challenges.](https://github.com/takinosaji/TestUnium/wiki#what-is-testunium)
+  2. [TestUnium is not a test runner...yet:)]()  
+  3. [I don't want to read stories, I want to start coding]()
 
-### What is TestUnium?
+### Hello! I am TestUnium ;)
 **TestUnium** was originally born from [java library](https://github.com/takinosaji/jUnium) for help in writing UI tests for [my wife :)](https://github.com/redheadTriss). 
 The matter is that, and you will agree with me, that in each mostly UI test solution automation QA is forced to write his own extensions, for instance extension methods for Selenium IWebDriver and IWebElements, and code infrastructure based on rules of certain test runner to avoid code duplication, ensure good encapsulation. At one moment we also were starting solving these problems and it's a place where an **idea of TestUnium came from - to supply automation QA engineers with efficient tools for which lacking in existing test runner frameworks and Selenium WebDriver**. 
-Eventually it has grown to standalone .NET-based framework which may be used not only in UI testing.
+Eventually it has grown to standalone .NET-based framework which may be used not only in UI testing. 
+Goals of TestUnium may be phrased as following:
+  1. To give flexible and understandable convenient-to-use infrastructure for test developers.
+  2. Given infrastructure must ensure following [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design) principles, good encapsulation, avoiding of duplication of code, transparency of code infrastructure, maintainability and scalability of code regardless of complexity and size of testing solution.
+  3. Received code schema must encourage test developer of 
 
-TestUnium is a toolset, which is built using Design Patterns, [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection), with elements of [Aspect Oriented Programming](https://en.wikipedia.org/wiki/Aspect-oriented_programming), which helps to keep your code clean, maintainable structured, helps to be compliant with [SOLID principles](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)). It is extremely important for big and complicated test projects with tons of functionality to be tested in different mods and conditions.
+So, TestUnium is a toolset, which is built using Design Patterns, [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection), with elements of [Aspect Oriented Programming](https://en.wikipedia.org/wiki/Aspect-oriented_programming), which helps to keep your code clean, maintainable structured, helps to be compliant with [SOLID principles](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)). It is extremely important for big and complicated test projects with tons of functionality to be tested in different mods and conditions.
 TestUnit is modular framework. So far it consists from following modules:
  - **TestUnium** - core module which contains an "engine" of the framework: basic abstractions and implementations used in other modules and ready to use by other developers.
  - **TestUnium.Selenium** - framework module integrated with [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) for developing UI tests. 
 
 ### TestUnium is not a test runner...yet:)
-As it started as add-on with several useful classes that completes test runner frameworks
+As it started as add-on with several useful classes that completes test runner frameworks it couldn't run tests from birth and we haven't teach it to do it since lots of already developed tools are available for use like [XUnit](https://xunit.github.io/), [NUnit](http://www.nunit.org/), etc. Maybe in future when existing ones wont satisfy our ideas and needs anymore we will raise TestUnium to test runner.
 In fact TestUnium is a bridge between test runner frameworks and other tools which are required for developing of various type of tests. It is not a test runner yet with all following consequences:
  - TestUnium cannot run your tests, you still need choose existing one and follow it's rules.
  - TestUnium doesn't affect test flow and as useful symbiotic works atop of ones.
