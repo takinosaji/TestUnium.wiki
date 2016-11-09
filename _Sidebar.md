@@ -16,7 +16,6 @@
   - **[[PageObjects|PageObjects]]**
     - [[MarkerAttribute|MarkerAttribute]]
     - [[LazyAttribute|LazyAttribute]]
-    - [[NameAttribute|NameAttribute]]
   - **[[Steps|Steps]]**
     - **[[Steps Modules|Steps Modules]]**
       - [[ExcludedStepAttribute|ExcludedStepAttribute]]
@@ -26,4 +25,6 @@
       - [[FakeStepOnlyAttribute|FakeStepOnlyAttribute]]
   - [[Sessions|Sessions]]
 * **Advanced usage**
+  - **[[Annotating|Annotating]]**
+    - [[NameAttribute|NameAttribute]]
   - [[Extending framework|Extending framework]]
