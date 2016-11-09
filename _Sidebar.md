@@ -3,7 +3,7 @@
 * **Overview**
   - [[Introduction|Home]]
   - [[Environment requirements|Environment requirements]]
-  - [[Distribution and installation|Distribution and installation]]
+  - [[Distribution and dependencies|Distribution and dependencies]]
   - **[[Release notes|Release notes]]**
     - [[TestUnium|TestUnium changelog]]
     - [[TestUnium.Selenium|TestUnium.Selenium changelog]]
