@@ -15,7 +15,7 @@ Eventually it has grown to standalone .NET-based framework which may be used not
 **Goals of TestUnium** may be phrased as following:
   1. To give flexible and understandable convenient-to-use infrastructure for test developers.
   2. Given infrastructure must ensure:
-   - following [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design) principles,
+   - following [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)) principles,
    - having good encapsulation and abstraction level, avoiding of duplication of code, 
    - guaranteeing transparency of code infrastructure, maintainability and scalability of code regardless of complexity and size of testing solution.
   3. Developing tests with TestUnium must encourage test developer to use well-known programming technics, established design patterns while developing code.
