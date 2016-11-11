@@ -29,7 +29,11 @@ public class YourStepModule: IStepModule
     public void AfterExecution(IStep step, StepState state){ /// your code. }
 }
 ```
-Step Module may have conditions, set by attributes, which restrict appliance of Step Module to your step.
+Step Module may have conditions, set by attributes, which restrict appliance of Step Module to your step. For example, if you want Step Module will be applied to only exact step, you may use the attribute *TargetStep*:
+```cs
+[TargetStep(typeof(StepOnWhichStepModuleToBeAppliedFor))]
+```
+
 
 ## Invocation of Step Module 
 To make Step Module work you have to register it  in the constructor of your test class.
