@@ -23,7 +23,7 @@ methods, which are core places to put logic of a step module.
 
 See example of creation of the Step Module:
 ```cs
-public class MakeScreenshotOnFailure : IStepModule
+public class YourStepModule: IStepModule
 {
     public void BeforeExecution(IStep step) { /// your code. }
     public void AfterExecution(IStep step, StepState state){ /// your code. }
@@ -32,9 +32,9 @@ public class MakeScreenshotOnFailure : IStepModule
 Step Module may have conditions, set by attributes, which restrict appliance of Step Module to your step.
 
 ## Invocation of Step Module 
-To make Step Module work you have to register it.
+To make Step Module work you have to register it(for example, in the constructor of your test class).
 See example:
 
 ```cs
-
+RegisterStepModule<YourStepModule>();
 ```
