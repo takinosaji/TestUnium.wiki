@@ -11,7 +11,7 @@
 
 ## Anatomy of Step Module ##
 
-**Step Module ** - is a class, which implements [IStepModule](). These interface defines 
+**Step Module ** - is a class, which implements [IStepModule](https://github.com/takinosaji/TestUnium/blob/master/src/TestUnium/Stepping/Modules/IStepModule.cs). These interface defines 
 ```cs  
      void AfterExecution(IStep step, StepState state);
 ``` 
