@@ -1,4 +1,7 @@
 ##v. 1.0.9##
+###New features###
+- Now NuGet package with module is available for wide range of target frameworks: **.Net 4.5 / 4.5.1 / 4.5.2 / 4.6 / 4.6.1**
+
 ###Changes to existing features###
 - Signature of **IScreenshotMaker.MakeScreenshot** method was changed now it returns _[String]_ path of saved screenshot file.
 - StepModule **TestUnium.Selenium.Stepping.Modules.MakeScreenshotOnFailure** now modifies output in case of occurrence of exceptions by rethrowing new **ScreenshotSavedException** with consuming actual exception as inner exception with adding of screenshot file path in exception message.
