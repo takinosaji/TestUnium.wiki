@@ -20,3 +20,12 @@ and
     void BeforeExecution(IStep step);
 ```
 methods, which are core places to put logic of a step module. 
+
+See example of creation of the Step Module:
+```cs
+public class MakeScreenshotOnFailure : IStepModule
+{
+    public void BeforeExecution(IStep step) { /// your code. }
+    public void AfterExecution(IStep step, StepState state){ /// your code. }
+}
+```
