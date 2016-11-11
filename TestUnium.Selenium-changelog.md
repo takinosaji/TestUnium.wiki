@@ -1,3 +1,8 @@
+##v. 1.0.9##
+###Changes to existing features###
+- Signature of **IScreenshotMaker.MakeScreenshot** method was changed now it returns _[String]_ path of saved screenshot file.
+- StepModule **TestUnium.Selenium.Stepping.Modules.MakeScreenshotOnFailure** now modifies output in case of occurrence of exceptions by rethrowing new **ScreenshotSavedException** with consuming actual exception as inner exception with adding of screenshot file path in exception message.
+
 ##v. 1.0.8##
 ###Changes to existing features###
 - Target version of _.NET_ framework was changed to v. 4.5.
