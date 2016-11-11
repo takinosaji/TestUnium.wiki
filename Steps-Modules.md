@@ -29,3 +29,11 @@ public class MakeScreenshotOnFailure : IStepModule
     public void AfterExecution(IStep step, StepState state){ /// your code. }
 }
 ```
+
+## Invocation of Step Module 
+
+See example:
+
+```cs
+
+```
