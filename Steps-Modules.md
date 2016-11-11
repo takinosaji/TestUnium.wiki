@@ -38,3 +38,7 @@ See example:
 ```cs
 RegisterStepModule<YourStepModule>();
 ```
+You can register as many Step Modules as you want. To cancel the registration you should use:
+```cs
+UnregisterStepModule<YourStepModule>();
+```
