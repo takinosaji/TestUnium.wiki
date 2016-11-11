@@ -32,7 +32,7 @@ public class YourStepModule: IStepModule
 Step Module may have conditions, set by attributes, which restrict appliance of Step Module to your step.
 
 ## Invocation of Step Module 
-To make Step Module work you have to register it(for example, in the constructor of your test class).
+To make Step Module work you have to register it  in the constructor of your test class.
 See example:
 
 ```cs
