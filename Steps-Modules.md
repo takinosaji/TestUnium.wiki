@@ -1,0 +1,22 @@
+*An introduction to Steps Modules.*
+
+## Table of content
+
+  1. [Introducton of Steps Modules]()
+  2. [Anatomy of Steps Modules]()
+  3. [Invocation of Steps Modules]()
+
+## Introduction of Steps Modules
+**Step Module** - it is an abstraction, which is represented by a class, which plays role for the set of actions, that are applied before and/or after of invocation of different steps.
+
+## Anatomy of Step Module ##
+
+**Step Module ** - is a class, which implements [IStepModule](). These interface defines 
+```cs  
+     void AfterExecution(IStep step, StepState state);
+``` 
+and 
+```cs  
+    void BeforeExecution(IStep step);
+```
+methods, which are core places to put logic of a step module. 
