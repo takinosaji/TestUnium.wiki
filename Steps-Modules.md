@@ -29,7 +29,7 @@ public class YourStepModule: IStepModule
     public void AfterExecution(IStep step, StepState state){ /// your code. }
 }
 ```
-Step Module may have conditions, set by attributes, which restrict appliance of Step Module to your step. For example, if you want Step Module will be applied to only exact step, you may use the attribute *TargetStep*:
+Step Module may have conditions, set by attributes, which restrict appliance of Step Module to your step. For example, if you want Step Module to be applied to only exact step, you may use the attribute *TargetStep*:
 ```cs
 [TargetStep(typeof(StepOnWhichStepModuleToBeAppliedFor))]
 ```
