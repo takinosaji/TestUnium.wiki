@@ -29,7 +29,7 @@ public class MakeScreenshotOnFailure : IStepModule
     public void AfterExecution(IStep step, StepState state){ /// your code. }
 }
 ```
-Step Module may have conditions, set by attributes, which restrict appliance of Step Module to your step
+Step Module may have conditions, set by attributes, which restrict appliance of Step Module to your step.
 
 ## Invocation of Step Module 
 To make Step Module work you have to register it.
