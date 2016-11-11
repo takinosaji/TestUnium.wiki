@@ -7,7 +7,7 @@
   3. [Invocation of Steps Modules](https://github.com/takinosaji/TestUnium/wiki/Steps-Modules#invocation-of-step-module)
 
 ## Introduction of Steps Modules
-**Step Module** - it is an abstraction, which is represented by a class, which plays role for the set of actions, that are applied before and/or after of invocation of different steps.
+**Step Module** - it is an abstraction, which is represented by a class, which plays role for the set of actions, that are applied before and/or after of invocation of different steps. Here, for example, you can analyze step result and do some action based on successful step completed or not.
 
 ## Anatomy of Step Module ##
 
