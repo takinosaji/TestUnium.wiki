@@ -18,6 +18,7 @@
     - [[LazyAttribute|LazyAttribute]]
   - **[[Steps|Steps]]**
     - **[[Steps Modules|Steps Modules]]**
+      - [[ReusableAttribute|ReusableAttribute]]
       - [[ExcludedStepAttribute|ExcludedStepAttribute]]
       - [[TargetStepAttribute|TargetStepAttribute]]
       - [[StepConditionsAttribute|StepConditionsAttribute]]
