@@ -40,7 +40,7 @@ public class CustomSettings: IWebSettings
 
 ## Instantiation of Settings
 
-In order to initialize custom Settings, that will be used in the tests you should use Customization before your test class:
+In order to initialize custom Settings, that will be used in the tests you should declare an attribute before every Test Class or before your BaseTest class:
 
 ```cs
   [Settings(typeof(YourSettings))]
