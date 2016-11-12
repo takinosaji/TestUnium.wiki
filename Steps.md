@@ -108,14 +108,6 @@ public class Login : BaseStep
         }
     }
 ```
-If you have some code which is not reusable, but you want to separate it from other code inside test method and you want to have all framework features being applied to this code (for example, Step Modules), you can put your code into 'Do<>()' method directly as *lambda-expression*.
-See example: 
-```cs
-  Do(() =>
-                {
-                    /// your code.
-                });
-```
 
 If you want to pass some data in the step you can use *lambda expressions*. In order to reuse step ('CreateUser' in example) with different data you should create fields for that needed data ('userName' and 'password' in example):
 
@@ -168,11 +160,8 @@ In fact steps are special implementations of Strategy design pattern which are i
 
 
 
-
-
 To create an instance of the Step in your *Test method* you should pass your step class in the method 'Do<>()'.
 See example:
-
 ```cs
 public void TestMethod()
         {
@@ -187,4 +176,14 @@ public void TestMethodWithReturningDataFromTheStep()
         {
             var newUserID = Do<CreateUser, int>();
         }
+```
+
+## Fake Steps 
+If you have some code which is not reusable, but you want to separate it from other code inside test method and you want to have all framework features being applied to this code (for example, Step Modules), you can put your code into 'Do<>()' method directly as *lambda-expression*.
+See example: 
+```cs
+  Do(() =>
+                {
+                    /// your code.
+                });
 ```
