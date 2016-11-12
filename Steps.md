@@ -81,7 +81,7 @@ public class SayHelloStep : ExecutableStep<String>
 [SettingsDriverStep](https://github.com/takinosaji/TestUnium/blob/b5af3365501d8bb9f8075e6986871a448cae987d/src/TestUnium/Stepping/Steps/Settings/SettingsDrivenStep.cs) is inherited from [KernelDrivenStep](https://github.com/takinosaji/TestUnium/blob/b5af3365501d8bb9f8075e6986871a448cae987d/src/TestUnium/Stepping/Steps/Kernel/KernelDrivenStep.cs) and it extends your class with a property `ISettings Settings`, which holds a reference to an object representing [Setting](https://github.com/takinosaji/TestUnium/wiki/Settings) of your current test context.
 
 #### WebDriverStep ####
-[WebDriverStep](https://github.com/takinosaji/TestUnium/blob/b5af3365501d8bb9f8075e6986871a448cae987d/src/TestUnium.Selenium/Stepping/WebDriverStep.cs) is inherited from [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with property `IWebDriver Driver` and additional methods: *MakeScreenshot()*, *GetCallingMethodName()*, and *GetTestClassType()*.  
+[WebDriverStep](https://github.com/takinosaji/TestUnium/blob/b5af3365501d8bb9f8075e6986871a448cae987d/src/TestUnium.Selenium/Stepping/WebDriverStep.cs) is inherited from [WebDriverDrivenStepCore](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Stepping/WebDriverDrivenStepCore.cs), which provides you with property `IWebDriver Driver` and additional methods: `MakeScreenshot()`, `GetCallingMethodName()`, and `GetTestClassType()`.  
 
 
 To simplify the work with steps it is convenient to create an abstract base Step class(derived from [**WebDriverStep**](https://github.com/takinosaji/TestUnium/blob/b5af3365501d8bb9f8075e6986871a448cae987d/src/TestUnium.Selenium/Stepping/WebDriverStep.cs) class), in which initialize custom [Settings](https://github.com/takinosaji/TestUnium/wiki/Settings), that will be used in the Steps.
@@ -107,6 +107,14 @@ public class Login : BaseStep
             mainPage.SignInButton.Click(); 
         }
     }
+```
+If you have some code which is not reusable, but you want to separate it from other code inside test method and you want to have all framework features being applied to this code (for example, Step Modules), you can put your code into 'Do<>()' method directly as *lambda-expression*.
+See example: 
+```cs
+  Do(() =>
+                {
+                    /// your code.
+                });
 ```
 
 If you want to pass some data in the step you can use *lambda expressions*. In order to reuse step ('CreateUser' in example) with different data you should create fields for that needed data ('userName' and 'password' in example):
@@ -156,13 +164,13 @@ public class CreateUser: WebDriverStep<int>
 ```
 
 ## Invocation of Steps 
-In fact steps are special implementations of Strategy design pattern which are invoked by numerous overloads of `Do` method of your test class or pre-built step types in framework.
+In fact steps are special implementations of Strategy design pattern which are invoked by numerous overloads of 'Do<>()' method of your test class or pre-built step types in framework.
 
 
 
 
 
-To create an instance of the Step in your *Test method* you should pass your step class in the method *Do<>()*.
+To create an instance of the Step in your *Test method* you should pass your step class in the method 'Do<>()'.
 See example:
 
 ```cs
