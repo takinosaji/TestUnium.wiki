@@ -40,12 +40,22 @@ public class CustomSettings: IWebSettings
 
 ## Instantiation of Settings
 
-In order to initialize custom Settings, that will be used in the Steps you should initialize them in every your Step class, derived from the *WebDriverStep*:
+In order to initialize custom Settings, that will be used in the Steps you should use Customization before your test class:
 
 ```cs
-public abstract class BaseStep : WebDriverStep
+  [Settings(typeof(YourSettings))]
+    public abstract class BaseTest : SeleniumCore, IDisposable
     {
-        public CustomSettings MySettings => (CustomSettings)Settings;
+        public YourSettings MySettings => (YourSettings)Settings;
+
+        protected BaseTest()
+        {
+            ApplyCustomization();
+        }
+        public void Dispose()
+        {
+            ShutDownWebDriver();
+        }
     }
 ```
 
