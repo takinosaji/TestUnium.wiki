@@ -1,6 +1,9 @@
 *An introduction to Settings.*
 
 ## What is Settings
+We provide an opportunity to load Settings in any custom format from Settings file: *.app* settings or *.json* file.
+We have default class `SettingsBase`. To create your settings you derived from this class and use appropriate Customizator with passing type of Object, representing your Settings, into Customizing constructor. 
+
 
 **Settings** - it is the customization class of the testing project, which consists of the custom static data that can be used in the tests, Steps and PageObjects.
 
