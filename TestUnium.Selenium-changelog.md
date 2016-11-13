@@ -1,6 +1,7 @@
 ##v. 1.0.9##
 ###New features###
-- Now NuGet package with module is available for wide range of target frameworks: **.Net 4.5 / 4.5.1 / 4.5.2 / 4.6 / 4.6.1**
+- Now NuGet package with module is available for wide range of target frameworks: **.Net 4.5 / 4.5.1 / 4.5.2 / 4.6 / 4.6.1**.
+ - Geckodriver was added to repository for demo projects.
 
 ###Changes to existing features###
 - Signature of **IScreenshotMaker.MakeScreenshot** method was changed now it returns _[String]_ path of saved screenshot file.
