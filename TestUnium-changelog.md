@@ -1,12 +1,17 @@
+##v. 1.1.11##
+###New features###
+- Now NuGet package with module is available for wide range of target frameworks: **.Net 4.5 / 4.5.1 / 4.5.2 / 4.6 / 4.6.1**
+ - **TestUnium.Stepping.Pipeline.StepModulesRegistrationStrategyAttribute** was added. This customizer may be used for enriching step execution flow with your own logic of registration of StepModules. This logic should be put in class implementing **TestUnium.Stepping.Pipeline.IStepModuleRegistrationStrategy**. 
+
 ##v. 1.1.10##
 ###New features###
 - **TestUnium.Annotating.NameAttribute** was added. It can be used for giving string based name to framework parts such as **Steps**.
 - Opportunity to restrict appliance of StepModules to Steps with new customizators for was added:
-  - **TestUnium.Stepping.Modules.Conditions.ExcludedStepAttribute** - allows you to define Steps upon which step module will not be invoked. Multiple customizators allowed. Inherited. Accepts more than one step.
-  - **TestUnium.Stepping.Modules.Conditions.TargetStepAttribute** - allows you to define Steps upon which step module will be invoked and ignored for others. Multiple customizators allowed. Inherited. Accepts more than one step.
-  - **TestUnium.Stepping.Modules.Conditions.StepConditionsAttribute** - allows you to define conditions which must be satisfied in step for invocation of particular StepModule.  Multiple customizators allowed. Inherited.
-  - **TestUnium.Stepping.Modules.Conditions.RealStepOnlyAttribute** - restricts appliance of StepModule for real step classes only.
-  - **TestUnium.Stepping.Modules.Conditions.FakeStepOnlyAttribute**- restricts appliance of StepModule for fake step classes only.
+  - **TestUnium.Stepping.Pipeline.Conditions.ExcludedStepAttribute** - allows you to define Steps upon which step module will not be invoked. Multiple customizators allowed. Inherited. Accepts more than one step.
+  - **TestUnium.Stepping.Pipeline.Conditions.TargetStepAttribute** - allows you to define Steps upon which step module will be invoked and ignored for others. Multiple customizators allowed. Inherited. Accepts more than one step.
+  - **TestUnium.Stepping.Pipeline.Conditions.StepConditionsAttribute** - allows you to define conditions which must be satisfied in step for invocation of particular StepModule.  Multiple customizators allowed. Inherited.
+  - **TestUnium.Stepping.Pipeline.Conditions.RealStepOnlyAttribute** - restricts appliance of StepModule for real step classes only.
+  - **TestUnium.Stepping.Pipeline.Conditions.FakeStepOnlyAttribute**- restricts appliance of StepModule for fake step classes only.
 
 ###Changes to existing features###
 - Target version of _.NET_ framework was changed to v. 4.5.
