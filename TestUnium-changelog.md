@@ -3,6 +3,11 @@
 - Now NuGet package with module is available for wide range of target frameworks: **.Net 4.5 / 4.5.1 / 4.5.2 / 4.6 / 4.6.1**
  - **TestUnium.Stepping.Pipeline.StepModulesRegistrationStrategyAttribute** was added. This customizer may be used for enriching step execution flow with your own logic of registration of StepModules. This logic should be put in class implementing **TestUnium.Stepping.Pipeline.IStepModuleRegistrationStrategy**. 
 
+###Changes to existing features###
+- **TestUnium.Sessioning.ISession** interface was exctended with:
+ 1. ISession Configure(Action<ISessionContext> contextSetUpAction) - which makes possible configure session context without writing plugins.
+ 2. ISession ConfigureKernel(Action<IKernel> kernelSetUpAction)  - which makes possible configure session kernel context without writing plugins.
+
 ##v. 1.1.10##
 ###New features###
 - **TestUnium.Annotating.NameAttribute** was added. It can be used for giving string based name to framework parts such as **Steps**.
