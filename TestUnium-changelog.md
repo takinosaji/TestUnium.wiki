@@ -5,8 +5,8 @@
 
 ###Changes to existing features###
 - **TestUnium.Sessioning.ISession** interface was exctended with:
- 1. ISession Configure(Action<ISessionContext> contextSetUpAction) - which makes possible configure session context without writing plugins.
- 2. ISession ConfigureKernel(Action<IKernel> kernelSetUpAction)  - which makes possible configure session kernel context without writing plugins.
+ 1. **ISession Configure(Action<ISessionContext> contextSetUpAction)** - which makes possible configure session context without writing plugins.
+ 2. **ISession ConfigureKernel(Action<IKernel> kernelSetUpAction)**  - which makes possible configure session kernel context without writing plugins.
 
 ##v. 1.1.10##
 ###New features###
