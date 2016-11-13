@@ -5,7 +5,7 @@
 - **TestUnium.Stepping.UseWithStepModuleAttribute** was added. It customized Step classes and allows to predefine StepModules which will be invoked in non reusable manner for particular step regardless of whether they were registered globally or not.
 
 ###Changes to existing features###
-- **TestUnium.Sessioning.ISession** interface was exctended with:
+- **TestUnium.Sessioning.ISession** interface was extended with:
  1. **ISession Configure(Action<ISessionContext> contextSetUpAction)** - which makes possible configure session context without writing plugins.
  2. **ISession ConfigureKernel(Action<IKernel> kernelSetUpAction)**  - which makes possible configure session kernel context without writing plugins.
 
