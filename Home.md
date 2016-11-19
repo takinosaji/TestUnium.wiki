@@ -5,7 +5,7 @@ Welcome to the TestUnium wiki!
 ## Table of content
   1. [What is TestUnium? Ideas behind, goals, challenges.](https://github.com/takinosaji/TestUnium/wiki#what-is-testunium)
   2. [TestUnium is not a test runner...yet:)](https://github.com/takinosaji/TestUnium/wiki#testunium-is-not-a-test-runneryet)  
-  3. [I don't want to read stories, I want to start coding]()
+  3. [I don't want to read stories, I want to start coding](https://github.com/takinosaji/TestUnium/wiki#i-dont-want-to-read-stories-i-want-to-start-coding)
 
 ### Hello! I am TestUnium ;)
 **TestUnium** was originally born from [java library](https://github.com/takinosaji/jUnium) to help in writing UI tests for [my wife :)](https://github.com/redheadTriss). 
