@@ -32,6 +32,7 @@ Thus keep in mind all following consequences:
  - TestUnium cannot run your tests, you still need choose existing one and follow it's rules.
  - TestUnium doesn't affect test flow and as useful symbiotic works atop of ones.
  - TestUnium offers instruments but doesn't oblige you to use all or any of them. In each particular situation you may choose different functionality for successful resolving of your task.
+
 In fact TestUnium is a bridge between test runner frameworks and other tools which are required for developing of various type of tests (for example Web UI tests). 
 Maybe in future when existing ones wont satisfy our ideas and needs anymore we will raise TestUnium to test runner.
 
