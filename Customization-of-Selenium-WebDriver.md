@@ -67,7 +67,7 @@ You can use default WebDriver initialization parameters, if you don't declare an
 
 Browser to use may be configured also via DefaultBrowser attributes:
 ```cs
-[DefaultBrowser(Browser.Chrome)] 
+[DefaultBrowser(Browser.Chrome)] //If the browser is not defined from the outside.
 [ForbiddenBrowsers(Browser.InternetExplorer)]
  public class CustomTestSuite : TestBase
     {
