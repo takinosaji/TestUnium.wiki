@@ -1,7 +1,7 @@
 *An introduction to Settings.*
 ## Table of content
 
-  1. [What is Settings] ()
+  1. [What is Settings] (https://github.com/takinosaji/TestUnium/wiki/Settings#what-is-settings)
   2. [Anatomy of Settings] ()
   3. [Instantiation of Settings] ()
 
