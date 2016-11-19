@@ -13,7 +13,7 @@ We have default class [`SettingsBase`](https://github.com/takinosaji/TestUnium/b
 **Settings** - it is the customization class of the testing project, which consists of the custom static data that can be used in the tests, Steps and PageObjects.
 
 ## Anatomy of Settings
-In order to create Settings you need to define a new class, which must be derived from *IWebSettings* interface. This interface already has basic properties, but you can add another properties in your class as many as you need.
+In order to create Settings you need to define a new class, which must be derived from [`IWebSettings`](https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/Settings/IWebSettings.cs) interface. This interface already has basic properties, but you can add another properties in your class as many as you need.
 
 Have a look at the example of simple **Settings class**:
 ```cs
