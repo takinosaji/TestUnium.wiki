@@ -62,8 +62,11 @@ public class SomeTest : BaseTest
         }
     }
 ```
-Browser may be configured also via DefaultBrowser attributes:
+
+You can use default WebDriver initialization parameters, if you don't declare any WebDriver attribute.
+
+Browser to use may be configured also via DefaultBrowser attributes:
 ```cs
-   [DefaultBrowser(Browser.Chrome)]
+   [DefaultBrowser(Browser.Chrome)] 
    [ForbiddenBrowsers(Browser.InternetExplorer)]
 ```
