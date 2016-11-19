@@ -3,7 +3,7 @@
 - Now NuGet package with module is available for wide range of target frameworks: **.Net 4.5 / 4.5.1 / 4.5.2 / 4.6 / 4.6.1**
 - **TestUnium.Stepping.Pipeline.UseStepModulesRegistrationStrategyAttribute** was added. This customizer may be used for enriching step execution flow with your own logic of registration of StepModules. This logic should be put in class implementing **TestUnium.Stepping.Pipeline.IStepModuleRegistrationStrategy**. 
 - **TestUnium.Stepping.UseWithStepModuleAttribute** was added. It customizes Step classes and allows to predefine StepModules which will be invoked in non reusable manner for particular step regardless of whether they were registered globally or not.
-- **TestUnium.Core.UseKernelAttribute** was added. It customizes test classes and allows to inject your own _IKernel_ based type which will be used in dependency injection and resolving operations related to target test class.
+- **TestUnium.Core.ConfigureKernelAttribute** was added. It customizes test classes and allows to inject your own instance of _IKernel_ based type which will be used in dependency injection and resolving operations related to target test class. For accomplishing this just create class which implements **TestUnium.Core.Configuration.IKernelConfigurer** with instantiation of required kernel and pass it's type to attribute constructor.
 
 ###Changes to existing features###
 - **TestUnium.Sessioning.ISession** interface was extended with:
