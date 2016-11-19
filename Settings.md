@@ -1,4 +1,9 @@
 *An introduction to Settings.*
+## Table of content
+
+  1. [What is Settings] ()
+  2. [Anatomy of Settings] ()
+  3. [Instantiation of Settings] ()
 
 ## What is Settings
 We provide an opportunity to load Settings in any custom format from Settings file: *.app* settings or *.json* file.
