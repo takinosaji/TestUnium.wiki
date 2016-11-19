@@ -42,6 +42,7 @@ public class CustomSettings: IWebSettings
         public string AnotherUrl { get; set; } //this property added by me     
     }
 ```
+In `PostDeserializationAction()` method we override those fields, that has been set in any custom format from Settings file: *.app* settings or *.json* file.
 
 ## Instantiation of Settings
 
