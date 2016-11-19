@@ -6,6 +6,7 @@
 - **TestUnium.Core.ConfigureKernelAttribute** was added. It customizes test classes and allows to inject your own instance of _IKernel_ based type which will be used in dependency injection and resolving operations related to target test class. For accomplishing this just create class which implements **TestUnium.Core.Configuration.IKernelConfigurer** with instantiation of required kernel and pass it's type to attribute constructor.
 
 ###Changes to existing features###
+- **TestUnium.Settings.ISettings** interface was extended with `ISettingsContext Context` property. It means that now instance of your settings class will hold a reference to test class which it belongs to. That may be useful for manipulationg with public members of your test class in `PostInitialize` method of your settings class.
 - **TestUnium.Sessioning.ISession** interface was extended with:
  1. **ISession Configure(Action<ISessionContext> contextSetUpAction)** - which makes possible configure session context without writing plugins.
  2. **ISession ConfigureKernel(Action<IKernel> kernelSetUpAction)**  - which makes possible configure session kernel context without writing plugins.
