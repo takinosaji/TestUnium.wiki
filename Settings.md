@@ -3,7 +3,7 @@
 
   1. [What is Settings] (https://github.com/takinosaji/TestUnium/wiki/Settings#what-is-settings)
   2. [Anatomy of Settings] (https://github.com/takinosaji/TestUnium/wiki/Settings#anatomy-of-settings)
-  3. [Instantiation of Settings] ()
+  3. [Instantiation of Settings] (https://github.com/takinosaji/TestUnium/wiki/Settings#instantiation-of-settings)
 
 ## What is Settings
 We provide an opportunity to load Settings in any custom format from Settings file: *.app* settings or *.json* file.
