@@ -62,3 +62,8 @@ public class SomeTest : BaseTest
         }
     }
 ```
+Browser may be configured also via DefaultBrowser attributes:
+```cs
+   [DefaultBrowser(Browser.Chrome)]
+   [ForbiddenBrowsers(Browser.InternetExplorer)]
+```
