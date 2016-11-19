@@ -2,7 +2,7 @@
 
 **WebDriver** attribute - it is the customization attribute for *Selenium WebDriver*, that allows you to set up any options and capabilities for driver while creating WebDriver instance.
 
-By default **TestUnium** framework provides you with basic customization of Selenium WebDriver, so, if you want to use your own WebDriver, you should create custom *WebDriver* attribute.
+By default **TestUnium** framework has a lots of build-in customizers (which allows you to run tests in FireFox browser) and provides you with basic customization of Selenium WebDriver, so, if you want to use your own WebDriver, you should create custom *WebDriver* attribute.
 
 In order to create WebDriver attribute you need to define a new class, which must be derived from [`WebDriverAttribute`] (https://github.com/takinosaji/TestUnium/blob/develop/src/TestUnium.Selenium/WebDriving/WebDriverAttribute.cs) class . 
 Have a look at the example of **WebDriver attribute** class:
