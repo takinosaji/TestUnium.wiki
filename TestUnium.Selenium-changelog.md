@@ -4,6 +4,7 @@
  - Geckodriver was added to repository for demo projects.
 
 ###Changes to existing features###
+- **TestUnium.Selenium.Settings.WebSettings** class was extended with `Browser Browser` property.
 - Signature of **IScreenshotMaker.MakeScreenshot** method was changed now it returns _[String]_ path of saved screenshot file.
 - StepModule **TestUnium.Selenium.Stepping.Modules.MakeScreenshotOnFailure** now modifies output in case of occurrence of exceptions by rethrowing new **ScreenshotSavedException** with consuming actual exception as inner exception with adding of screenshot file path in exception message.
 
