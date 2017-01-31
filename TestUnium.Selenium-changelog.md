@@ -2,7 +2,6 @@
 ###Changes to existing features###
 - TestUnium.Selenium is moving from **Ninject** to **Castle Windsor** in regards to **IoC** framework of choice. Thus several public classes related to dependency injection inside framework changed their names. Since that parts are not well documented yet list of changed code entities wont be stated here.
 
-
 ##v. 1.0.11##
 ###Bug fixes###
 - Bug with null `ISettings Settings` reference in **PageObject** class was fixed.
