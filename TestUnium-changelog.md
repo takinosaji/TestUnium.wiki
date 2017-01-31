@@ -1,3 +1,8 @@
+##v. 1.1.13##
+###Changes to existing features###
+- TestUnium is moving from **Ninject** to **Castle Windsor** in regards to **IoC** framework of choice. Thus several public classes related to dependency injection inside framework changed their names. Since that parts are not well documented yet list of changed code entities wont be stated here.
+- _UnregisterStepModule_ and _UnregisterStepModules_ methods were temporarily removed from _TestUnium.Stepping.Pipeline.IStepModuleRegistrator_ interface in regards to moving to **Castle Windsor**.
+
 ##v. 1.1.12##
 ###New features###
 - Now NuGet package with module is available for wide range of target frameworks: **.Net 4.5 / 4.5.1 / 4.5.2 / 4.6 / 4.6.1**
