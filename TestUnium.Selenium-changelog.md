@@ -1,6 +1,8 @@
 ##v. 1.0.12##
 ###Changes to existing features###
 - TestUnium.Selenium is moving from **Ninject** to **Castle Windsor** in regards to **IoC** framework of choice. Thus several public classes related to dependency injection inside framework changed their names. Since that parts are not well documented yet list of changed code entities wont be stated here.
+###New features###
+- `IBrowserGetter` interface and base implementations were added. When resolved from test class `WebDriverDrivenTest.Container` it's _GetBrowser()_ method will return value of `Browser` property of principal test class.
 
 ##v. 1.0.11##
 ###Bug fixes###
